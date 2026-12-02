@@ -1,0 +1,1751 @@
+{
+  "task": "B2_decoder_vs_halo_depth_disentanglement",
+  "checkpoint": "experiments/runs/aligned_comparison/B0_seed42/checkpoint.pth (omitted from repository; see docs/DATA_PROVENANCE.md)",
+  "seed": 42,
+  "replay_verification": {
+    "H1_vs_saved_minibatch_spot_embedding_max_abs": 0.0,
+    "H3_vs_saved_full_spot_embedding_max_abs": 0.0,
+    "H1_leiden_target_k5_matches_saved_minibatch_evaluation": true,
+    "H3_leiden_target_k5_matches_saved_evaluation": true,
+    "forensic_note": "In B0_seed42, saved minibatch_argmax.npy (raw emb.argmax) collapses to K=1 (ARI=0.0, all 3484 spots -> dim 16) because kl_only=True imposes no logit classification constraint. Saved minibatch_evaluation.json (ARI=0.1357, K=5) was computed from minibatch_labels.npy via Leiden target-K=5 search, not argmax."
+  },
+  "grid": {
+    "H1_1hop_halo": {
+      "description": "1-hop tile-and-halo (training-time batch config)",
+      "inference_stats": {
+        "n_batches": 117,
+        "cell_count_min": 55,
+        "cell_count_median": 70.0,
+        "cell_count_max": 76,
+        "gene_count_min": 478,
+        "gene_count_median": 543.0,
+        "gene_count_max": 585,
+        "spatial_edges_min": 312,
+        "spatial_edges_median": 330.0,
+        "spatial_edges_max": 348,
+        "spot_gene_edges_min": 627,
+        "spot_gene_edges_median": 727.0,
+        "spot_gene_edges_max": 851
+      },
+      "similarity_to_H3_full": {
+        "mean_spot_cosine": 0.9999949336051941,
+        "min_spot_cosine": 0.9998571872711182,
+        "mean_spot_l2": 0.02121654525399208,
+        "max_spot_l2": 0.12525412440299988
+      },
+      "decoders": {
+        "D1_raw_argmax": {
+          "k_realized": 1,
+          "ari": 0.0,
+          "nmi": 0.0,
+          "boundary_f1": 0.0,
+          "rare_f1_primary": 0.0,
+          "rare_f1_secondary": 0.0,
+          "rare_enrichment_primary": null,
+          "predicted_rare_count_primary": 0,
+          "cluster_sizes": [
+            3484
+          ],
+          "embedding_diagnostics": {
+            "n_spots": 3484,
+            "dimension": 104,
+            "effective_rank": 3.4725964748134266,
+            "centered_total_sum_squares": 68.09861577267101,
+            "zero_norm_spot_count": 0,
+            "knn_k": 10,
+            "knn_purity": 0.4891791044776119,
+            "chance": 0.22046148969011695,
+            "chance_without_self": 0.22023767731276697,
+            "same_class_cosine": 0.9997888443295114,
+            "different_class_cosine": 0.9996019056009398,
+            "class_separation": 0.00018693872857167282,
+            "spatial_neighbor_cosine_mean": 0.9997995192376751,
+            "spatial_neighbor_squared_distance_mean": 0.021970653053178888
+          }
+        },
+        "D1_kmeans_k5_raw": {
+          "k_realized": 5,
+          "ari": 0.14961702788715797,
+          "nmi": 0.23356291059515547,
+          "boundary_f1": 0.5974039042060777,
+          "rare_f1_primary": 0.008830022075055188,
+          "rare_f1_secondary": 0.0,
+          "rare_enrichment_primary": 0.14384805945499585,
+          "predicted_rare_count_primary": 173,
+          "cluster_sizes": [
+            910,
+            877,
+            814,
+            710,
+            173
+          ]
+        },
+        "D1_kmeans_k5_l2norm": {
+          "k_realized": 5,
+          "ari": 0.1494518800496945,
+          "nmi": 0.23342947217668591,
+          "boundary_f1": 0.5969503296260883,
+          "rare_f1_primary": 0.008830022075055188,
+          "rare_f1_secondary": 0.0,
+          "rare_enrichment_primary": 0.14384805945499585,
+          "predicted_rare_count_primary": 173,
+          "cluster_sizes": [
+            910,
+            878,
+            815,
+            708,
+            173
+          ]
+        },
+        "D2_leiden_res0.5": {
+          "resolution": 0.5,
+          "k_realized": 8,
+          "ari": 0.11389782289450413,
+          "nmi": 0.20557094769820403,
+          "boundary_f1": 0.5986382448489164,
+          "rare_f1_primary": 0.13559322033898305,
+          "rare_f1_secondary": 0.13559322033898305,
+          "rare_enrichment_primary": 4.0355212355212355,
+          "predicted_rare_count_primary": 74,
+          "cluster_sizes": [
+            694,
+            687,
+            653,
+            567,
+            393,
+            222,
+            194,
+            74
+          ]
+        },
+        "D2_leiden_target_k5": {
+          "selected_resolution": 0.15,
+          "k_realized": 5,
+          "ari": 0.13569515137389992,
+          "nmi": 0.212950413240464,
+          "boundary_f1": 0.5840899052853707,
+          "rare_f1_primary": 0.0,
+          "rare_f1_secondary": 0.0,
+          "rare_enrichment_primary": null,
+          "predicted_rare_count_primary": 0,
+          "cluster_sizes": [
+            1109,
+            856,
+            729,
+            568,
+            222
+          ],
+          "resolution_sweep_coarse": [
+            {
+              "resolution": 0.1,
+              "k": 4
+            },
+            {
+              "resolution": 0.15,
+              "k": 5
+            }
+          ]
+        },
+        "D2_leiden_fine_first_k5": {
+          "selected_resolution": 0.12,
+          "k_realized": 5,
+          "ari": 0.13194101991910998,
+          "nmi": 0.21213326244741793,
+          "boundary_f1": 0.5782976605276257,
+          "rare_f1_primary": 0.0,
+          "rare_f1_secondary": 0.0,
+          "rare_enrichment_primary": null,
+          "predicted_rare_count_primary": 0,
+          "cluster_sizes": [
+            1141,
+            842,
+            703,
+            618,
+            180
+          ]
+        }
+      },
+      "fine_leiden_sweep_005_060": [
+        {
+          "resolution": 0.05,
+          "k": 3
+        },
+        {
+          "resolution": 0.06,
+          "k": 3
+        },
+        {
+          "resolution": 0.07,
+          "k": 2
+        },
+        {
+          "resolution": 0.08,
+          "k": 4
+        },
+        {
+          "resolution": 0.09,
+          "k": 4
+        },
+        {
+          "resolution": 0.1,
+          "k": 4
+        },
+        {
+          "resolution": 0.11,
+          "k": 4
+        },
+        {
+          "resolution": 0.12,
+          "k": 5
+        },
+        {
+          "resolution": 0.13,
+          "k": 5
+        },
+        {
+          "resolution": 0.14,
+          "k": 5
+        },
+        {
+          "resolution": 0.15,
+          "k": 5
+        },
+        {
+          "resolution": 0.16,
+          "k": 5
+        },
+        {
+          "resolution": 0.17,
+          "k": 5
+        },
+        {
+          "resolution": 0.18,
+          "k": 6
+        },
+        {
+          "resolution": 0.19,
+          "k": 5
+        },
+        {
+          "resolution": 0.2,
+          "k": 6
+        },
+        {
+          "resolution": 0.21,
+          "k": 5
+        },
+        {
+          "resolution": 0.22,
+          "k": 5
+        },
+        {
+          "resolution": 0.23,
+          "k": 5
+        },
+        {
+          "resolution": 0.24,
+          "k": 5
+        },
+        {
+          "resolution": 0.25,
+          "k": 5
+        },
+        {
+          "resolution": 0.26,
+          "k": 6
+        },
+        {
+          "resolution": 0.27,
+          "k": 6
+        },
+        {
+          "resolution": 0.28,
+          "k": 7
+        },
+        {
+          "resolution": 0.29,
+          "k": 7
+        },
+        {
+          "resolution": 0.3,
+          "k": 7
+        },
+        {
+          "resolution": 0.31,
+          "k": 7
+        },
+        {
+          "resolution": 0.32,
+          "k": 7
+        },
+        {
+          "resolution": 0.33,
+          "k": 7
+        },
+        {
+          "resolution": 0.34,
+          "k": 7
+        },
+        {
+          "resolution": 0.35,
+          "k": 7
+        },
+        {
+          "resolution": 0.36,
+          "k": 7
+        },
+        {
+          "resolution": 0.37,
+          "k": 8
+        },
+        {
+          "resolution": 0.38,
+          "k": 7
+        },
+        {
+          "resolution": 0.39,
+          "k": 8
+        },
+        {
+          "resolution": 0.4,
+          "k": 8
+        },
+        {
+          "resolution": 0.41,
+          "k": 6
+        },
+        {
+          "resolution": 0.42,
+          "k": 6
+        },
+        {
+          "resolution": 0.43,
+          "k": 6
+        },
+        {
+          "resolution": 0.44,
+          "k": 7
+        },
+        {
+          "resolution": 0.45,
+          "k": 8
+        },
+        {
+          "resolution": 0.46,
+          "k": 8
+        },
+        {
+          "resolution": 0.47,
+          "k": 8
+        },
+        {
+          "resolution": 0.48,
+          "k": 7
+        },
+        {
+          "resolution": 0.49,
+          "k": 8
+        },
+        {
+          "resolution": 0.5,
+          "k": 8
+        },
+        {
+          "resolution": 0.51,
+          "k": 8
+        },
+        {
+          "resolution": 0.52,
+          "k": 8
+        },
+        {
+          "resolution": 0.53,
+          "k": 7
+        },
+        {
+          "resolution": 0.54,
+          "k": 7
+        },
+        {
+          "resolution": 0.55,
+          "k": 7
+        },
+        {
+          "resolution": 0.56,
+          "k": 9
+        },
+        {
+          "resolution": 0.57,
+          "k": 8
+        },
+        {
+          "resolution": 0.58,
+          "k": 7
+        },
+        {
+          "resolution": 0.59,
+          "k": 9
+        },
+        {
+          "resolution": 0.6,
+          "k": 8
+        }
+      ]
+    },
+    "H2_3hop_halo": {
+      "description": "3-hop halo (induced spatial + 3-hop Top-Z genes)",
+      "inference_stats": {
+        "n_batches": 117,
+        "cell_count_min": 121,
+        "cell_count_median": 194.0,
+        "cell_count_max": 213,
+        "gene_count_min": 1498,
+        "gene_count_median": 2264.0,
+        "gene_count_max": 2903,
+        "spatial_edges_min": 1228,
+        "spatial_edges_median": 1896.0,
+        "spatial_edges_max": 2090,
+        "spot_gene_edges_min": 2420,
+        "spot_gene_edges_median": 3880.0,
+        "spot_gene_edges_max": 4260
+      },
+      "similarity_to_H3_full": {
+        "mean_spot_cosine": 0.9999980926513672,
+        "min_spot_cosine": 0.9999842643737793,
+        "mean_spot_l2": 0.013242690823972225,
+        "max_spot_l2": 0.04161103814840317
+      },
+      "decoders": {
+        "D1_raw_argmax": {
+          "k_realized": 1,
+          "ari": 0.0,
+          "nmi": 0.0,
+          "boundary_f1": 0.0,
+          "rare_f1_primary": 0.0,
+          "rare_f1_secondary": 0.0,
+          "rare_enrichment_primary": null,
+          "predicted_rare_count_primary": 0,
+          "cluster_sizes": [
+            3484
+          ],
+          "embedding_diagnostics": {
+            "n_spots": 3484,
+            "dimension": 104,
+            "effective_rank": 3.407734597297624,
+            "centered_total_sum_squares": 67.2442073995612,
+            "zero_norm_spot_count": 0,
+            "knn_k": 10,
+            "knn_purity": 0.4908151549942595,
+            "chance": 0.22046148969011695,
+            "chance_without_self": 0.22023767731276697,
+            "same_class_cosine": 0.9997932545424538,
+            "different_class_cosine": 0.9996064487591022,
+            "class_separation": 0.0001868057833516179,
+            "spatial_neighbor_cosine_mean": 0.9998031351527433,
+            "spatial_neighbor_squared_distance_mean": 0.02157670175301022
+          }
+        },
+        "D1_kmeans_k5_raw": {
+          "k_realized": 5,
+          "ari": 0.1453589035524409,
+          "nmi": 0.22859914537315854,
+          "boundary_f1": 0.5985926036831861,
+          "rare_f1_primary": 0.008888888888888889,
+          "rare_f1_secondary": 0.0,
+          "rare_enrichment_primary": 0.1463865546218487,
+          "predicted_rare_count_primary": 170,
+          "cluster_sizes": [
+            1059,
+            799,
+            766,
+            690,
+            170
+          ]
+        },
+        "D1_kmeans_k5_l2norm": {
+          "k_realized": 5,
+          "ari": 0.14541346175048547,
+          "nmi": 0.22859840895975495,
+          "boundary_f1": 0.598942221335196,
+          "rare_f1_primary": 0.008888888888888889,
+          "rare_f1_secondary": 0.0,
+          "rare_enrichment_primary": 0.1463865546218487,
+          "predicted_rare_count_primary": 170,
+          "cluster_sizes": [
+            1058,
+            799,
+            767,
+            690,
+            170
+          ]
+        },
+        "D2_leiden_res0.5": {
+          "resolution": 0.5,
+          "k_realized": 8,
+          "ari": 0.11306444820550207,
+          "nmi": 0.20409616449486775,
+          "boundary_f1": 0.6011504424778761,
+          "rare_f1_primary": 0.12535612535612536,
+          "rare_f1_secondary": 0.12535612535612536,
+          "rare_enrichment_primary": 3.8555331991951705,
+          "predicted_rare_count_primary": 71,
+          "cluster_sizes": [
+            663,
+            616,
+            609,
+            578,
+            380,
+            303,
+            264,
+            71
+          ]
+        },
+        "D2_leiden_target_k5": {
+          "selected_resolution": 0.1,
+          "k_realized": 5,
+          "ari": 0.12919722310021944,
+          "nmi": 0.2145463838680802,
+          "boundary_f1": 0.583213524366665,
+          "rare_f1_primary": 0.01762114537444934,
+          "rare_f1_secondary": 0.0,
+          "rare_enrichment_primary": 0.2860426929392446,
+          "predicted_rare_count_primary": 174,
+          "cluster_sizes": [
+            1130,
+            921,
+            685,
+            574,
+            174
+          ],
+          "resolution_sweep_coarse": [
+            {
+              "resolution": 0.1,
+              "k": 5
+            }
+          ]
+        },
+        "D2_leiden_fine_first_k5": {
+          "selected_resolution": 0.1,
+          "k_realized": 5,
+          "ari": 0.12919722310021944,
+          "nmi": 0.2145463838680802,
+          "boundary_f1": 0.583213524366665,
+          "rare_f1_primary": 0.01762114537444934,
+          "rare_f1_secondary": 0.0,
+          "rare_enrichment_primary": 0.2860426929392446,
+          "predicted_rare_count_primary": 174,
+          "cluster_sizes": [
+            1130,
+            921,
+            685,
+            574,
+            174
+          ]
+        }
+      },
+      "fine_leiden_sweep_005_060": [
+        {
+          "resolution": 0.05,
+          "k": 2
+        },
+        {
+          "resolution": 0.06,
+          "k": 3
+        },
+        {
+          "resolution": 0.07,
+          "k": 3
+        },
+        {
+          "resolution": 0.08,
+          "k": 4
+        },
+        {
+          "resolution": 0.09,
+          "k": 4
+        },
+        {
+          "resolution": 0.1,
+          "k": 5
+        },
+        {
+          "resolution": 0.11,
+          "k": 5
+        },
+        {
+          "resolution": 0.12,
+          "k": 5
+        },
+        {
+          "resolution": 0.13,
+          "k": 5
+        },
+        {
+          "resolution": 0.14,
+          "k": 4
+        },
+        {
+          "resolution": 0.15,
+          "k": 5
+        },
+        {
+          "resolution": 0.16,
+          "k": 6
+        },
+        {
+          "resolution": 0.17,
+          "k": 6
+        },
+        {
+          "resolution": 0.18,
+          "k": 6
+        },
+        {
+          "resolution": 0.19,
+          "k": 6
+        },
+        {
+          "resolution": 0.2,
+          "k": 6
+        },
+        {
+          "resolution": 0.21,
+          "k": 6
+        },
+        {
+          "resolution": 0.22,
+          "k": 6
+        },
+        {
+          "resolution": 0.23,
+          "k": 6
+        },
+        {
+          "resolution": 0.24,
+          "k": 6
+        },
+        {
+          "resolution": 0.25,
+          "k": 8
+        },
+        {
+          "resolution": 0.26,
+          "k": 8
+        },
+        {
+          "resolution": 0.27,
+          "k": 8
+        },
+        {
+          "resolution": 0.28,
+          "k": 7
+        },
+        {
+          "resolution": 0.29,
+          "k": 8
+        },
+        {
+          "resolution": 0.3,
+          "k": 7
+        },
+        {
+          "resolution": 0.31,
+          "k": 7
+        },
+        {
+          "resolution": 0.32,
+          "k": 8
+        },
+        {
+          "resolution": 0.33,
+          "k": 8
+        },
+        {
+          "resolution": 0.34,
+          "k": 8
+        },
+        {
+          "resolution": 0.35,
+          "k": 8
+        },
+        {
+          "resolution": 0.36,
+          "k": 8
+        },
+        {
+          "resolution": 0.37,
+          "k": 7
+        },
+        {
+          "resolution": 0.38,
+          "k": 8
+        },
+        {
+          "resolution": 0.39,
+          "k": 8
+        },
+        {
+          "resolution": 0.4,
+          "k": 8
+        },
+        {
+          "resolution": 0.41,
+          "k": 7
+        },
+        {
+          "resolution": 0.42,
+          "k": 8
+        },
+        {
+          "resolution": 0.43,
+          "k": 8
+        },
+        {
+          "resolution": 0.44,
+          "k": 8
+        },
+        {
+          "resolution": 0.45,
+          "k": 7
+        },
+        {
+          "resolution": 0.46,
+          "k": 9
+        },
+        {
+          "resolution": 0.47,
+          "k": 8
+        },
+        {
+          "resolution": 0.48,
+          "k": 7
+        },
+        {
+          "resolution": 0.49,
+          "k": 8
+        },
+        {
+          "resolution": 0.5,
+          "k": 8
+        },
+        {
+          "resolution": 0.51,
+          "k": 9
+        },
+        {
+          "resolution": 0.52,
+          "k": 9
+        },
+        {
+          "resolution": 0.53,
+          "k": 8
+        },
+        {
+          "resolution": 0.54,
+          "k": 9
+        },
+        {
+          "resolution": 0.55,
+          "k": 9
+        },
+        {
+          "resolution": 0.56,
+          "k": 10
+        },
+        {
+          "resolution": 0.57,
+          "k": 10
+        },
+        {
+          "resolution": 0.58,
+          "k": 9
+        },
+        {
+          "resolution": 0.59,
+          "k": 9
+        },
+        {
+          "resolution": 0.6,
+          "k": 9
+        }
+      ]
+    },
+    "H2b_3hop_core_genes": {
+      "description": "3-hop halo (induced spatial + core-only Top-Z genes)",
+      "inference_stats": {
+        "n_batches": 117,
+        "cell_count_min": 121,
+        "cell_count_median": 194.0,
+        "cell_count_max": 213,
+        "gene_count_min": 478,
+        "gene_count_median": 543.0,
+        "gene_count_max": 585,
+        "spatial_edges_min": 1228,
+        "spatial_edges_median": 1896.0,
+        "spatial_edges_max": 2090,
+        "spot_gene_edges_min": 752,
+        "spot_gene_edges_median": 1096.0,
+        "spot_gene_edges_max": 1474
+      },
+      "similarity_to_H3_full": {
+        "mean_spot_cosine": 0.9999945163726807,
+        "min_spot_cosine": 0.9998697638511658,
+        "mean_spot_l2": 0.02174953743815422,
+        "max_spot_l2": 0.11959780752658844
+      },
+      "decoders": {
+        "D1_raw_argmax": {
+          "k_realized": 1,
+          "ari": 0.0,
+          "nmi": 0.0,
+          "boundary_f1": 0.0,
+          "rare_f1_primary": 0.0,
+          "rare_f1_secondary": 0.0,
+          "rare_enrichment_primary": null,
+          "predicted_rare_count_primary": 0,
+          "cluster_sizes": [
+            3484
+          ],
+          "embedding_diagnostics": {
+            "n_spots": 3484,
+            "dimension": 104,
+            "effective_rank": 3.4478476767710826,
+            "centered_total_sum_squares": 68.3294316206755,
+            "zero_norm_spot_count": 0,
+            "knn_k": 10,
+            "knn_purity": 0.4953214695752009,
+            "chance": 0.22046148969011695,
+            "chance_without_self": 0.22023767731276697,
+            "same_class_cosine": 0.9997898178255006,
+            "different_class_cosine": 0.9996000505499691,
+            "class_separation": 0.00018976727553143835,
+            "spatial_neighbor_cosine_mean": 0.999800816800683,
+            "spatial_neighbor_squared_distance_mean": 0.02182780660589698
+          }
+        },
+        "D1_kmeans_k5_raw": {
+          "k_realized": 5,
+          "ari": 0.14984077197398868,
+          "nmi": 0.23185915516385036,
+          "boundary_f1": 0.5977358490566038,
+          "rare_f1_primary": 0.013245033112582781,
+          "rare_f1_secondary": 0.0,
+          "rare_enrichment_primary": 0.21577208918249377,
+          "predicted_rare_count_primary": 173,
+          "cluster_sizes": [
+            926,
+            851,
+            817,
+            717,
+            173
+          ]
+        },
+        "D1_kmeans_k5_l2norm": {
+          "k_realized": 5,
+          "ari": 0.14989588093336145,
+          "nmi": 0.23186056172504965,
+          "boundary_f1": 0.5989546688109357,
+          "rare_f1_primary": 0.01327433628318584,
+          "rare_f1_secondary": 0.0,
+          "rare_enrichment_primary": 0.21702657807308967,
+          "predicted_rare_count_primary": 172,
+          "cluster_sizes": [
+            924,
+            860,
+            815,
+            713,
+            172
+          ]
+        },
+        "D2_leiden_res0.5": {
+          "resolution": 0.5,
+          "k_realized": 8,
+          "ari": 0.11470846409397105,
+          "nmi": 0.20235504551483857,
+          "boundary_f1": 0.6015555948382535,
+          "rare_f1_primary": 0.1348314606741573,
+          "rare_f1_secondary": 0.1348314606741573,
+          "rare_enrichment_primary": 3.929323308270676,
+          "predicted_rare_count_primary": 76,
+          "cluster_sizes": [
+            743,
+            633,
+            592,
+            512,
+            388,
+            291,
+            249,
+            76
+          ]
+        },
+        "D2_leiden_target_k5": {
+          "selected_resolution": 0.15,
+          "k_realized": 5,
+          "ari": 0.12968176230777595,
+          "nmi": 0.21278265394341497,
+          "boundary_f1": 0.5822433610780816,
+          "rare_f1_primary": 0.0,
+          "rare_f1_secondary": 0.0,
+          "rare_enrichment_primary": null,
+          "predicted_rare_count_primary": 0,
+          "cluster_sizes": [
+            1116,
+            865,
+            732,
+            592,
+            179
+          ],
+          "resolution_sweep_coarse": [
+            {
+              "resolution": 0.1,
+              "k": 4
+            },
+            {
+              "resolution": 0.15,
+              "k": 5
+            }
+          ]
+        },
+        "D2_leiden_fine_first_k5": {
+          "selected_resolution": 0.12,
+          "k_realized": 5,
+          "ari": 0.12899753479937462,
+          "nmi": 0.2121947537832734,
+          "boundary_f1": 0.5816634505962099,
+          "rare_f1_primary": 0.0,
+          "rare_f1_secondary": 0.0,
+          "rare_enrichment_primary": null,
+          "predicted_rare_count_primary": 0,
+          "cluster_sizes": [
+            1096,
+            886,
+            737,
+            589,
+            176
+          ]
+        }
+      },
+      "fine_leiden_sweep_005_060": [
+        {
+          "resolution": 0.05,
+          "k": 2
+        },
+        {
+          "resolution": 0.06,
+          "k": 3
+        },
+        {
+          "resolution": 0.07,
+          "k": 3
+        },
+        {
+          "resolution": 0.08,
+          "k": 3
+        },
+        {
+          "resolution": 0.09,
+          "k": 3
+        },
+        {
+          "resolution": 0.1,
+          "k": 4
+        },
+        {
+          "resolution": 0.11,
+          "k": 4
+        },
+        {
+          "resolution": 0.12,
+          "k": 5
+        },
+        {
+          "resolution": 0.13,
+          "k": 4
+        },
+        {
+          "resolution": 0.14,
+          "k": 5
+        },
+        {
+          "resolution": 0.15,
+          "k": 5
+        },
+        {
+          "resolution": 0.16,
+          "k": 5
+        },
+        {
+          "resolution": 0.17,
+          "k": 5
+        },
+        {
+          "resolution": 0.18,
+          "k": 6
+        },
+        {
+          "resolution": 0.19,
+          "k": 6
+        },
+        {
+          "resolution": 0.2,
+          "k": 5
+        },
+        {
+          "resolution": 0.21,
+          "k": 5
+        },
+        {
+          "resolution": 0.22,
+          "k": 6
+        },
+        {
+          "resolution": 0.23,
+          "k": 6
+        },
+        {
+          "resolution": 0.24,
+          "k": 6
+        },
+        {
+          "resolution": 0.25,
+          "k": 6
+        },
+        {
+          "resolution": 0.26,
+          "k": 7
+        },
+        {
+          "resolution": 0.27,
+          "k": 6
+        },
+        {
+          "resolution": 0.28,
+          "k": 8
+        },
+        {
+          "resolution": 0.29,
+          "k": 7
+        },
+        {
+          "resolution": 0.3,
+          "k": 7
+        },
+        {
+          "resolution": 0.31,
+          "k": 8
+        },
+        {
+          "resolution": 0.32,
+          "k": 8
+        },
+        {
+          "resolution": 0.33,
+          "k": 8
+        },
+        {
+          "resolution": 0.34,
+          "k": 8
+        },
+        {
+          "resolution": 0.35,
+          "k": 8
+        },
+        {
+          "resolution": 0.36,
+          "k": 8
+        },
+        {
+          "resolution": 0.37,
+          "k": 9
+        },
+        {
+          "resolution": 0.38,
+          "k": 8
+        },
+        {
+          "resolution": 0.39,
+          "k": 7
+        },
+        {
+          "resolution": 0.4,
+          "k": 9
+        },
+        {
+          "resolution": 0.41,
+          "k": 9
+        },
+        {
+          "resolution": 0.42,
+          "k": 9
+        },
+        {
+          "resolution": 0.43,
+          "k": 9
+        },
+        {
+          "resolution": 0.44,
+          "k": 9
+        },
+        {
+          "resolution": 0.45,
+          "k": 8
+        },
+        {
+          "resolution": 0.46,
+          "k": 9
+        },
+        {
+          "resolution": 0.47,
+          "k": 9
+        },
+        {
+          "resolution": 0.48,
+          "k": 8
+        },
+        {
+          "resolution": 0.49,
+          "k": 9
+        },
+        {
+          "resolution": 0.5,
+          "k": 8
+        },
+        {
+          "resolution": 0.51,
+          "k": 8
+        },
+        {
+          "resolution": 0.52,
+          "k": 9
+        },
+        {
+          "resolution": 0.53,
+          "k": 9
+        },
+        {
+          "resolution": 0.54,
+          "k": 8
+        },
+        {
+          "resolution": 0.55,
+          "k": 8
+        },
+        {
+          "resolution": 0.56,
+          "k": 10
+        },
+        {
+          "resolution": 0.57,
+          "k": 8
+        },
+        {
+          "resolution": 0.58,
+          "k": 8
+        },
+        {
+          "resolution": 0.59,
+          "k": 8
+        },
+        {
+          "resolution": 0.6,
+          "k": 8
+        }
+      ]
+    },
+    "H3_full_graph": {
+      "description": "Full-graph inference (complete adjacency & all genes)",
+      "inference_stats": {
+        "n_batches": 1,
+        "cell_count_min": 3484,
+        "cell_count_median": 3484.0,
+        "cell_count_max": 3484,
+        "gene_count_min": 18085,
+        "gene_count_median": 18085.0,
+        "gene_count_max": 18085,
+        "spatial_edges_min": 38624,
+        "spatial_edges_median": 38624.0,
+        "spatial_edges_max": 38624,
+        "spot_gene_edges_min": 69680,
+        "spot_gene_edges_median": 69680.0,
+        "spot_gene_edges_max": 69680
+      },
+      "similarity_to_H3_full": {
+        "mean_spot_cosine": 1.0,
+        "min_spot_cosine": 0.9999997615814209,
+        "mean_spot_l2": 0.0,
+        "max_spot_l2": 0.0
+      },
+      "decoders": {
+        "D1_raw_argmax": {
+          "k_realized": 1,
+          "ari": 0.0,
+          "nmi": 0.0,
+          "boundary_f1": 0.0,
+          "rare_f1_primary": 0.0,
+          "rare_f1_secondary": 0.0,
+          "rare_enrichment_primary": null,
+          "predicted_rare_count_primary": 0,
+          "cluster_sizes": [
+            3484
+          ],
+          "embedding_diagnostics": {
+            "n_spots": 3484,
+            "dimension": 104,
+            "effective_rank": 3.338564886322113,
+            "centered_total_sum_squares": 66.5021926283257,
+            "zero_norm_spot_count": 0,
+            "knn_k": 10,
+            "knn_purity": 0.4892078071182549,
+            "chance": 0.22046148969011695,
+            "chance_without_self": 0.22023767731276697,
+            "same_class_cosine": 0.9997973393014714,
+            "different_class_cosine": 0.999610293648173,
+            "class_separation": 0.00018704565329841216,
+            "spatial_neighbor_cosine_mean": 0.9998066180717101,
+            "spatial_neighbor_squared_distance_mean": 0.021195015736103204
+          }
+        },
+        "D1_kmeans_k5_raw": {
+          "k_realized": 5,
+          "ari": 0.14259590151298346,
+          "nmi": 0.22704686737741614,
+          "boundary_f1": 0.5958951878051211,
+          "rare_f1_primary": 0.008888888888888889,
+          "rare_f1_secondary": 0.0,
+          "rare_enrichment_primary": 0.1463865546218487,
+          "predicted_rare_count_primary": 170,
+          "cluster_sizes": [
+            1004,
+            823,
+            809,
+            678,
+            170
+          ]
+        },
+        "D1_kmeans_k5_l2norm": {
+          "k_realized": 5,
+          "ari": 0.14270073020921806,
+          "nmi": 0.22711686396869504,
+          "boundary_f1": 0.5958569863559406,
+          "rare_f1_primary": 0.008888888888888889,
+          "rare_f1_secondary": 0.0,
+          "rare_enrichment_primary": 0.1463865546218487,
+          "predicted_rare_count_primary": 170,
+          "cluster_sizes": [
+            1004,
+            822,
+            809,
+            679,
+            170
+          ]
+        },
+        "D2_leiden_res0.5": {
+          "resolution": 0.5,
+          "k_realized": 7,
+          "ari": 0.10935571446902256,
+          "nmi": 0.1909644441701536,
+          "boundary_f1": 0.5919928825622776,
+          "rare_f1_primary": 0.0,
+          "rare_f1_secondary": 0.0,
+          "rare_enrichment_primary": null,
+          "predicted_rare_count_primary": 0,
+          "cluster_sizes": [
+            765,
+            693,
+            575,
+            554,
+            382,
+            332,
+            183
+          ]
+        },
+        "D2_leiden_target_k5": {
+          "selected_resolution": 0.1,
+          "k_realized": 4,
+          "ari": 0.029767027463103838,
+          "nmi": 0.06668775955846712,
+          "boundary_f1": 0.5335234022333096,
+          "rare_f1_primary": 0.004618937644341801,
+          "rare_f1_secondary": 0.004618937644341801,
+          "rare_enrichment_primary": 0.08132586367880486,
+          "predicted_rare_count_primary": 153,
+          "cluster_sizes": [
+            1375,
+            1251,
+            705,
+            153
+          ],
+          "resolution_sweep_coarse": [
+            {
+              "resolution": 0.1,
+              "k": 4
+            },
+            {
+              "resolution": 0.15,
+              "k": 6
+            },
+            {
+              "resolution": 0.2,
+              "k": 7
+            },
+            {
+              "resolution": 0.25,
+              "k": 7
+            },
+            {
+              "resolution": 0.3,
+              "k": 8
+            },
+            {
+              "resolution": 0.35,
+              "k": 8
+            },
+            {
+              "resolution": 0.4,
+              "k": 8
+            },
+            {
+              "resolution": 0.45,
+              "k": 8
+            },
+            {
+              "resolution": 0.5,
+              "k": 7
+            },
+            {
+              "resolution": 0.55,
+              "k": 8
+            },
+            {
+              "resolution": 0.6,
+              "k": 9
+            },
+            {
+              "resolution": 0.65,
+              "k": 10
+            },
+            {
+              "resolution": 0.7,
+              "k": 10
+            },
+            {
+              "resolution": 0.75,
+              "k": 11
+            },
+            {
+              "resolution": 0.8,
+              "k": 11
+            },
+            {
+              "resolution": 0.85,
+              "k": 11
+            },
+            {
+              "resolution": 0.9,
+              "k": 10
+            },
+            {
+              "resolution": 0.95,
+              "k": 11
+            },
+            {
+              "resolution": 1.0,
+              "k": 11
+            },
+            {
+              "resolution": 1.05,
+              "k": 12
+            },
+            {
+              "resolution": 1.1,
+              "k": 13
+            },
+            {
+              "resolution": 1.15,
+              "k": 13
+            },
+            {
+              "resolution": 1.2,
+              "k": 14
+            },
+            {
+              "resolution": 1.25,
+              "k": 14
+            },
+            {
+              "resolution": 1.3,
+              "k": 14
+            },
+            {
+              "resolution": 1.35,
+              "k": 15
+            },
+            {
+              "resolution": 1.4,
+              "k": 16
+            },
+            {
+              "resolution": 1.45,
+              "k": 17
+            },
+            {
+              "resolution": 1.5,
+              "k": 16
+            },
+            {
+              "resolution": 1.55,
+              "k": 16
+            },
+            {
+              "resolution": 1.6,
+              "k": 17
+            },
+            {
+              "resolution": 1.65,
+              "k": 16
+            },
+            {
+              "resolution": 1.7,
+              "k": 18
+            },
+            {
+              "resolution": 1.75,
+              "k": 18
+            },
+            {
+              "resolution": 1.8,
+              "k": 19
+            },
+            {
+              "resolution": 1.85,
+              "k": 18
+            },
+            {
+              "resolution": 1.9,
+              "k": 17
+            },
+            {
+              "resolution": 1.95,
+              "k": 19
+            },
+            {
+              "resolution": 2.0,
+              "k": 18
+            },
+            {
+              "resolution": 2.05,
+              "k": 18
+            },
+            {
+              "resolution": 2.1,
+              "k": 19
+            },
+            {
+              "resolution": 2.15,
+              "k": 19
+            },
+            {
+              "resolution": 2.2,
+              "k": 20
+            },
+            {
+              "resolution": 2.25,
+              "k": 21
+            },
+            {
+              "resolution": 2.3,
+              "k": 21
+            },
+            {
+              "resolution": 2.35,
+              "k": 20
+            },
+            {
+              "resolution": 2.4,
+              "k": 22
+            },
+            {
+              "resolution": 2.45,
+              "k": 24
+            },
+            {
+              "resolution": 2.5,
+              "k": 22
+            },
+            {
+              "resolution": 2.55,
+              "k": 23
+            },
+            {
+              "resolution": 2.6,
+              "k": 24
+            },
+            {
+              "resolution": 2.65,
+              "k": 23
+            },
+            {
+              "resolution": 2.7,
+              "k": 22
+            },
+            {
+              "resolution": 2.75,
+              "k": 23
+            },
+            {
+              "resolution": 2.8,
+              "k": 23
+            },
+            {
+              "resolution": 2.85,
+              "k": 23
+            },
+            {
+              "resolution": 2.9,
+              "k": 22
+            },
+            {
+              "resolution": 2.95,
+              "k": 25
+            },
+            {
+              "resolution": 3.0,
+              "k": 25
+            }
+          ]
+        },
+        "D2_leiden_fine_first_k5": null
+      },
+      "fine_leiden_sweep_005_060": [
+        {
+          "resolution": 0.05,
+          "k": 3
+        },
+        {
+          "resolution": 0.06,
+          "k": 3
+        },
+        {
+          "resolution": 0.07,
+          "k": 3
+        },
+        {
+          "resolution": 0.08,
+          "k": 3
+        },
+        {
+          "resolution": 0.09,
+          "k": 4
+        },
+        {
+          "resolution": 0.1,
+          "k": 4
+        },
+        {
+          "resolution": 0.11,
+          "k": 4
+        },
+        {
+          "resolution": 0.12,
+          "k": 4
+        },
+        {
+          "resolution": 0.13,
+          "k": 4
+        },
+        {
+          "resolution": 0.14,
+          "k": 4
+        },
+        {
+          "resolution": 0.15,
+          "k": 6
+        },
+        {
+          "resolution": 0.16,
+          "k": 6
+        },
+        {
+          "resolution": 0.17,
+          "k": 6
+        },
+        {
+          "resolution": 0.18,
+          "k": 7
+        },
+        {
+          "resolution": 0.19,
+          "k": 6
+        },
+        {
+          "resolution": 0.2,
+          "k": 7
+        },
+        {
+          "resolution": 0.21,
+          "k": 7
+        },
+        {
+          "resolution": 0.22,
+          "k": 7
+        },
+        {
+          "resolution": 0.23,
+          "k": 7
+        },
+        {
+          "resolution": 0.24,
+          "k": 7
+        },
+        {
+          "resolution": 0.25,
+          "k": 7
+        },
+        {
+          "resolution": 0.26,
+          "k": 7
+        },
+        {
+          "resolution": 0.27,
+          "k": 7
+        },
+        {
+          "resolution": 0.28,
+          "k": 8
+        },
+        {
+          "resolution": 0.29,
+          "k": 8
+        },
+        {
+          "resolution": 0.3,
+          "k": 8
+        },
+        {
+          "resolution": 0.31,
+          "k": 8
+        },
+        {
+          "resolution": 0.32,
+          "k": 8
+        },
+        {
+          "resolution": 0.33,
+          "k": 7
+        },
+        {
+          "resolution": 0.34,
+          "k": 8
+        },
+        {
+          "resolution": 0.35,
+          "k": 8
+        },
+        {
+          "resolution": 0.36,
+          "k": 8
+        },
+        {
+          "resolution": 0.37,
+          "k": 7
+        },
+        {
+          "resolution": 0.38,
+          "k": 8
+        },
+        {
+          "resolution": 0.39,
+          "k": 8
+        },
+        {
+          "resolution": 0.4,
+          "k": 8
+        },
+        {
+          "resolution": 0.41,
+          "k": 8
+        },
+        {
+          "resolution": 0.42,
+          "k": 8
+        },
+        {
+          "resolution": 0.43,
+          "k": 8
+        },
+        {
+          "resolution": 0.44,
+          "k": 8
+        },
+        {
+          "resolution": 0.45,
+          "k": 8
+        },
+        {
+          "resolution": 0.46,
+          "k": 8
+        },
+        {
+          "resolution": 0.47,
+          "k": 9
+        },
+        {
+          "resolution": 0.48,
+          "k": 8
+        },
+        {
+          "resolution": 0.49,
+          "k": 9
+        },
+        {
+          "resolution": 0.5,
+          "k": 7
+        },
+        {
+          "resolution": 0.51,
+          "k": 8
+        },
+        {
+          "resolution": 0.52,
+          "k": 9
+        },
+        {
+          "resolution": 0.53,
+          "k": 9
+        },
+        {
+          "resolution": 0.54,
+          "k": 9
+        },
+        {
+          "resolution": 0.55,
+          "k": 8
+        },
+        {
+          "resolution": 0.56,
+          "k": 9
+        },
+        {
+          "resolution": 0.57,
+          "k": 9
+        },
+        {
+          "resolution": 0.58,
+          "k": 9
+        },
+        {
+          "resolution": 0.59,
+          "k": 9
+        },
+        {
+          "resolution": 0.6,
+          "k": 9
+        }
+      ]
+    }
+  },
+  "runtime_sec": 136.84,
+  "torch": "2.5.1+cu121",
+  "cuda": "12.1",
+  "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU"
+}

@@ -1,0 +1,32 @@
+{
+  "batch": 0,
+  "layers": [
+    {
+      "layer": 0,
+      "n_spatial_edges": 336,
+      "source_input_l2_mean": 2.2992444038391113,
+      "weighted_message_l2_mean": 0.047250356525182724
+    },
+    {
+      "layer": 1,
+      "n_spatial_edges": 336,
+      "source_input_l2_mean": 10.188905715942383,
+      "weighted_message_l2_mean": 0.18797853589057922
+    },
+    {
+      "layer": 2,
+      "n_spatial_edges": 336,
+      "source_input_l2_mean": 10.197454452514648,
+      "weighted_message_l2_mean": 0.20559947192668915
+    }
+  ],
+  "spatial_relation_msg_gradient_norms": [
+    0.001384761999361217,
+    0.001221429673023522,
+    0.0010520078940317035
+  ],
+  "enabled_minus_disabled_max_abs": 0.942792534828186,
+  "disabled_minus_Astar_max_abs": 0.0,
+  "eval_repeat_bitwise_equal": true,
+  "dropout_disabled": true
+}

@@ -1,0 +1,3840 @@
+{
+  "task": "B1_reference_label_lineage_sensitivity",
+  "scope": "27 audited A1 predictions scored identically against obs['final_annot'] and obs['lab_lynn']",
+  "h5ad_path": "data/raw/human_lymph_node_A1/adata_RNA.h5ad",
+  "n_spots": 3484,
+  "spot_id_order_matches_spatialglue_official": true,
+  "label_diff_summary": {
+    "n_differing_spots": 59,
+    "fraction_differing": 0.0169345579793341,
+    "transitions_lab_lynn_to_final_annot": [
+      {
+        "lab_lynn": "cortex",
+        "final_annot": "follicle",
+        "spot_count": 31
+      },
+      {
+        "lab_lynn": "medulla cords",
+        "final_annot": "medulla vessels",
+        "spot_count": 20
+      },
+      {
+        "lab_lynn": "medulla sinuses",
+        "final_annot": "medulla vessels",
+        "spot_count": 3
+      },
+      {
+        "lab_lynn": "capsule",
+        "final_annot": "follicle",
+        "spot_count": 2
+      },
+      {
+        "lab_lynn": "medulla cords",
+        "final_annot": "follicle",
+        "spot_count": 2
+      },
+      {
+        "lab_lynn": "subcapsular sinus",
+        "final_annot": "follicle",
+        "spot_count": 1
+      }
+    ],
+    "full_contingency_table": {
+      "capsule": {
+        "capsule": 202,
+        "cortex": 0,
+        "follicle": 0,
+        "hilum": 0,
+        "medulla cords": 0,
+        "medulla sinuses": 0,
+        "medulla vessels": 0,
+        "pericapsular adipose tissue": 0,
+        "subcapsular sinus": 0,
+        "trabeculae": 0
+      },
+      "cortex": {
+        "capsule": 0,
+        "cortex": 722,
+        "follicle": 0,
+        "hilum": 0,
+        "medulla cords": 0,
+        "medulla sinuses": 0,
+        "medulla vessels": 0,
+        "pericapsular adipose tissue": 0,
+        "subcapsular sinus": 0,
+        "trabeculae": 0
+      },
+      "follicle": {
+        "capsule": 2,
+        "cortex": 31,
+        "follicle": 60,
+        "hilum": 0,
+        "medulla cords": 2,
+        "medulla sinuses": 0,
+        "medulla vessels": 0,
+        "pericapsular adipose tissue": 0,
+        "subcapsular sinus": 1,
+        "trabeculae": 0
+      },
+      "hilum": {
+        "capsule": 0,
+        "cortex": 0,
+        "follicle": 0,
+        "hilum": 23,
+        "medulla cords": 0,
+        "medulla sinuses": 0,
+        "medulla vessels": 0,
+        "pericapsular adipose tissue": 0,
+        "subcapsular sinus": 0,
+        "trabeculae": 0
+      },
+      "medulla cords": {
+        "capsule": 0,
+        "cortex": 0,
+        "follicle": 0,
+        "hilum": 0,
+        "medulla cords": 1166,
+        "medulla sinuses": 0,
+        "medulla vessels": 0,
+        "pericapsular adipose tissue": 0,
+        "subcapsular sinus": 0,
+        "trabeculae": 0
+      },
+      "medulla sinuses": {
+        "capsule": 0,
+        "cortex": 0,
+        "follicle": 0,
+        "hilum": 0,
+        "medulla cords": 0,
+        "medulla sinuses": 794,
+        "medulla vessels": 0,
+        "pericapsular adipose tissue": 0,
+        "subcapsular sinus": 0,
+        "trabeculae": 0
+      },
+      "medulla vessels": {
+        "capsule": 0,
+        "cortex": 0,
+        "follicle": 0,
+        "hilum": 0,
+        "medulla cords": 20,
+        "medulla sinuses": 3,
+        "medulla vessels": 57,
+        "pericapsular adipose tissue": 0,
+        "subcapsular sinus": 0,
+        "trabeculae": 0
+      },
+      "pericapsular adipose tissue": {
+        "capsule": 0,
+        "cortex": 0,
+        "follicle": 0,
+        "hilum": 0,
+        "medulla cords": 0,
+        "medulla sinuses": 0,
+        "medulla vessels": 0,
+        "pericapsular adipose tissue": 320,
+        "subcapsular sinus": 0,
+        "trabeculae": 0
+      },
+      "subcapsular sinus": {
+        "capsule": 0,
+        "cortex": 0,
+        "follicle": 0,
+        "hilum": 0,
+        "medulla cords": 0,
+        "medulla sinuses": 0,
+        "medulla vessels": 0,
+        "pericapsular adipose tissue": 0,
+        "subcapsular sinus": 73,
+        "trabeculae": 0
+      },
+      "trabeculae": {
+        "capsule": 0,
+        "cortex": 0,
+        "follicle": 0,
+        "hilum": 0,
+        "medulla cords": 0,
+        "medulla sinuses": 0,
+        "medulla vessels": 0,
+        "pericapsular adipose tissue": 0,
+        "subcapsular sinus": 0,
+        "trabeculae": 8
+      }
+    }
+  },
+  "rare_domain_definitions": {
+    "final_annot": {
+      "n_spots": 3484,
+      "n_domains": 10,
+      "rare_domains_primary_le_5pct": [
+        "follicle",
+        "hilum",
+        "medulla vessels",
+        "subcapsular sinus",
+        "trabeculae"
+      ],
+      "rare_domains_secondary_lt_5pct": [
+        "follicle",
+        "hilum",
+        "medulla vessels",
+        "subcapsular sinus",
+        "trabeculae"
+      ],
+      "total_rare_spots_primary": 280,
+      "total_rare_fraction_primary": 0.08036739380022963,
+      "domains": [
+        {
+          "domain": "capsule",
+          "spots": 202,
+          "share": 0.05797933409873708,
+          "is_rare_primary_le_5pct": false,
+          "is_rare_secondary_lt_5pct": false
+        },
+        {
+          "domain": "cortex",
+          "spots": 722,
+          "share": 0.20723306544202066,
+          "is_rare_primary_le_5pct": false,
+          "is_rare_secondary_lt_5pct": false
+        },
+        {
+          "domain": "follicle",
+          "spots": 96,
+          "share": 0.027554535017221583,
+          "is_rare_primary_le_5pct": true,
+          "is_rare_secondary_lt_5pct": true
+        },
+        {
+          "domain": "hilum",
+          "spots": 23,
+          "share": 0.006601607347876005,
+          "is_rare_primary_le_5pct": true,
+          "is_rare_secondary_lt_5pct": true
+        },
+        {
+          "domain": "medulla cords",
+          "spots": 1166,
+          "share": 0.3346727898966705,
+          "is_rare_primary_le_5pct": false,
+          "is_rare_secondary_lt_5pct": false
+        },
+        {
+          "domain": "medulla sinuses",
+          "spots": 794,
+          "share": 0.22789896670493687,
+          "is_rare_primary_le_5pct": false,
+          "is_rare_secondary_lt_5pct": false
+        },
+        {
+          "domain": "medulla vessels",
+          "spots": 80,
+          "share": 0.022962112514351322,
+          "is_rare_primary_le_5pct": true,
+          "is_rare_secondary_lt_5pct": true
+        },
+        {
+          "domain": "pericapsular adipose tissue",
+          "spots": 320,
+          "share": 0.09184845005740529,
+          "is_rare_primary_le_5pct": false,
+          "is_rare_secondary_lt_5pct": false
+        },
+        {
+          "domain": "subcapsular sinus",
+          "spots": 73,
+          "share": 0.02095292766934558,
+          "is_rare_primary_le_5pct": true,
+          "is_rare_secondary_lt_5pct": true
+        },
+        {
+          "domain": "trabeculae",
+          "spots": 8,
+          "share": 0.002296211251435132,
+          "is_rare_primary_le_5pct": true,
+          "is_rare_secondary_lt_5pct": true
+        }
+      ]
+    },
+    "lab_lynn": {
+      "n_spots": 3484,
+      "n_domains": 10,
+      "rare_domains_primary_le_5pct": [
+        "follicle",
+        "hilum",
+        "medulla vessels",
+        "subcapsular sinus",
+        "trabeculae"
+      ],
+      "rare_domains_secondary_lt_5pct": [
+        "follicle",
+        "hilum",
+        "medulla vessels",
+        "subcapsular sinus",
+        "trabeculae"
+      ],
+      "total_rare_spots_primary": 222,
+      "total_rare_fraction_primary": 0.06371986222732491,
+      "domains": [
+        {
+          "domain": "capsule",
+          "spots": 204,
+          "share": 0.05855338691159587,
+          "is_rare_primary_le_5pct": false,
+          "is_rare_secondary_lt_5pct": false
+        },
+        {
+          "domain": "cortex",
+          "spots": 753,
+          "share": 0.2161308840413318,
+          "is_rare_primary_le_5pct": false,
+          "is_rare_secondary_lt_5pct": false
+        },
+        {
+          "domain": "follicle",
+          "spots": 60,
+          "share": 0.01722158438576349,
+          "is_rare_primary_le_5pct": true,
+          "is_rare_secondary_lt_5pct": true
+        },
+        {
+          "domain": "hilum",
+          "spots": 23,
+          "share": 0.006601607347876005,
+          "is_rare_primary_le_5pct": true,
+          "is_rare_secondary_lt_5pct": true
+        },
+        {
+          "domain": "medulla cords",
+          "spots": 1188,
+          "share": 0.3409873708381171,
+          "is_rare_primary_le_5pct": false,
+          "is_rare_secondary_lt_5pct": false
+        },
+        {
+          "domain": "medulla sinuses",
+          "spots": 797,
+          "share": 0.22876004592422503,
+          "is_rare_primary_le_5pct": false,
+          "is_rare_secondary_lt_5pct": false
+        },
+        {
+          "domain": "medulla vessels",
+          "spots": 57,
+          "share": 0.016360505166475317,
+          "is_rare_primary_le_5pct": true,
+          "is_rare_secondary_lt_5pct": true
+        },
+        {
+          "domain": "pericapsular adipose tissue",
+          "spots": 320,
+          "share": 0.09184845005740529,
+          "is_rare_primary_le_5pct": false,
+          "is_rare_secondary_lt_5pct": false
+        },
+        {
+          "domain": "subcapsular sinus",
+          "spots": 74,
+          "share": 0.02123995407577497,
+          "is_rare_primary_le_5pct": true,
+          "is_rare_secondary_lt_5pct": true
+        },
+        {
+          "domain": "trabeculae",
+          "spots": 8,
+          "share": 0.002296211251435132,
+          "is_rare_primary_le_5pct": true,
+          "is_rare_secondary_lt_5pct": true
+        }
+      ]
+    },
+    "rare_domain_names_unchanged_primary": true,
+    "rare_domain_names_unchanged_secondary": true,
+    "rare_spot_count_delta": -58
+  },
+  "arm_summaries": {
+    "default_A": {
+      "group": "1_default_100ep_AB",
+      "seeds": [
+        0,
+        1,
+        42
+      ],
+      "metrics": {
+        "ari": {
+          "final_annot": {
+            "n": 3,
+            "values": [
+              0.3301786901654815,
+              0.3300643322896545,
+              0.3298212370561191
+            ],
+            "mean": 0.33002141983708505,
+            "sd": 0.00018254941875382348,
+            "min": 0.3298212370561191,
+            "max": 0.3301786901654815
+          },
+          "lab_lynn": {
+            "n": 3,
+            "values": [
+              0.33765592798517285,
+              0.3374956771941666,
+              0.33728720812918755
+            ],
+            "mean": 0.3374796044361757,
+            "sd": 0.00018488464839334738,
+            "min": 0.33728720812918755,
+            "max": 0.33765592798517285
+          },
+          "delta_lab_lynn_minus_final_annot": {
+            "mean": 0.007458184599090645,
+            "sd": 2.3916768148449836e-05,
+            "values_by_seed": [
+              0.00747723781969134,
+              0.007431344904512138,
+              0.007465971073068456
+            ]
+          }
+        },
+        "nmi": {
+          "final_annot": {
+            "n": 3,
+            "values": [
+              0.402621779716879,
+              0.4024987996455572,
+              0.4022510963300915
+            ],
+            "mean": 0.40245722523084254,
+            "sd": 0.00018880642806646112,
+            "min": 0.4022510963300915,
+            "max": 0.402621779716879
+          },
+          "lab_lynn": {
+            "n": 3,
+            "values": [
+              0.40487546797731677,
+              0.4047174903949474,
+              0.40449348703728555
+            ],
+            "mean": 0.4046954818031832,
+            "sd": 0.00019193916541541449,
+            "min": 0.40449348703728555,
+            "max": 0.40487546797731677
+          },
+          "delta_lab_lynn_minus_final_annot": {
+            "mean": 0.0022382565723406875,
+            "sd": 1.786126390039983e-05,
+            "values_by_seed": [
+              0.0022536882604377584,
+              0.0022186907493902397,
+              0.002242390707194064
+            ]
+          }
+        },
+        "boundary_f1": {
+          "final_annot": {
+            "n": 3,
+            "values": [
+              0.5531101739588824,
+              0.5525240543034138,
+              0.552652414885194
+            ],
+            "mean": 0.5527622143824967,
+            "sd": 0.0003081006488756734,
+            "min": 0.5525240543034138,
+            "max": 0.5531101739588824
+          },
+          "lab_lynn": {
+            "n": 3,
+            "values": [
+              0.5543391188251001,
+              0.5537454933903058,
+              0.5538770053475935
+            ],
+            "mean": 0.553987205854333,
+            "sd": 0.00031177861211594476,
+            "min": 0.5537454933903058,
+            "max": 0.5543391188251001
+          },
+          "delta_lab_lynn_minus_final_annot": {
+            "mean": 0.0012249914718364119,
+            "sd": 3.7689238846125262e-06,
+            "values_by_seed": [
+              0.0012289448662177183,
+              0.0012214390868919844,
+              0.001224590462399533
+            ]
+          }
+        },
+        "rare_f1_primary": {
+          "final_annot": {
+            "n": 3,
+            "values": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "mean": 0.0,
+            "sd": 0.0,
+            "min": 0.0,
+            "max": 0.0
+          },
+          "lab_lynn": {
+            "n": 3,
+            "values": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "mean": 0.0,
+            "sd": 0.0,
+            "min": 0.0,
+            "max": 0.0
+          },
+          "delta_lab_lynn_minus_final_annot": {
+            "mean": 0.0,
+            "sd": 0.0,
+            "values_by_seed": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "rare_f1_secondary": {
+          "final_annot": {
+            "n": 3,
+            "values": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "mean": 0.0,
+            "sd": 0.0,
+            "min": 0.0,
+            "max": 0.0
+          },
+          "lab_lynn": {
+            "n": 3,
+            "values": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "mean": 0.0,
+            "sd": 0.0,
+            "min": 0.0,
+            "max": 0.0
+          },
+          "delta_lab_lynn_minus_final_annot": {
+            "mean": 0.0,
+            "sd": 0.0,
+            "values_by_seed": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        }
+      }
+    },
+    "default_B_k10": {
+      "group": "1_default_100ep_AB",
+      "seeds": [
+        0,
+        1,
+        42
+      ],
+      "metrics": {
+        "ari": {
+          "final_annot": {
+            "n": 3,
+            "values": [
+              0.33037032090154905,
+              0.3292382572245398,
+              0.3297397251923839
+            ],
+            "mean": 0.3297827677728243,
+            "sd": 0.0005672579131216629,
+            "min": 0.3292382572245398,
+            "max": 0.33037032090154905
+          },
+          "lab_lynn": {
+            "n": 3,
+            "values": [
+              0.33781928326312816,
+              0.3367100857551256,
+              0.3371900649547573
+            ],
+            "mean": 0.33723981132433706,
+            "sd": 0.0005562695424922447,
+            "min": 0.3367100857551256,
+            "max": 0.33781928326312816
+          },
+          "delta_lab_lynn_minus_final_annot": {
+            "mean": 0.007457043551512758,
+            "sd": 1.2822675730126363e-05,
+            "values_by_seed": [
+              0.007448962361579103,
+              0.007471828530585811,
+              0.007450339762373359
+            ]
+          }
+        },
+        "nmi": {
+          "final_annot": {
+            "n": 3,
+            "values": [
+              0.40202815544037135,
+              0.4014544642105459,
+              0.4023518406355821
+            ],
+            "mean": 0.4019448200954998,
+            "sd": 0.00045445538486338106,
+            "min": 0.4014544642105459,
+            "max": 0.4023518406355821
+          },
+          "lab_lynn": {
+            "n": 3,
+            "values": [
+              0.4042554496894796,
+              0.4036910965016024,
+              0.4045934065854013
+            ],
+            "mean": 0.4041799842588278,
+            "sd": 0.00045586417412306574,
+            "min": 0.4036910965016024,
+            "max": 0.4045934065854013
+          },
+          "delta_lab_lynn_minus_final_annot": {
+            "mean": 0.002235164163327974,
+            "sd": 7.248234927654837e-06,
+            "values_by_seed": [
+              0.002227294249108225,
+              0.002236632291056473,
+              0.002241565949819224
+            ]
+          }
+        },
+        "boundary_f1": {
+          "final_annot": {
+            "n": 3,
+            "values": [
+              0.5536574104610514,
+              0.5521245711269465,
+              0.5517469123571759
+            ],
+            "mean": 0.5525096313150579,
+            "sd": 0.0010117827151020875,
+            "min": 0.5517469123571759,
+            "max": 0.5536574104610514
+          },
+          "lab_lynn": {
+            "n": 3,
+            "values": [
+              0.5547611092549282,
+              0.5533422459893048,
+              0.552960856473737
+            ],
+            "mean": 0.5536880705726567,
+            "sd": 0.0009486429786196974,
+            "min": 0.552960856473737,
+            "max": 0.5547611092549282
+          },
+          "delta_lab_lynn_minus_final_annot": {
+            "mean": 0.0011784392575987512,
+            "sd": 6.475401380677535e-05,
+            "values_by_seed": [
+              0.0011036987938767284,
+              0.0012176748623583533,
+              0.001213944116561172
+            ]
+          }
+        },
+        "rare_f1_primary": {
+          "final_annot": {
+            "n": 3,
+            "values": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "mean": 0.0,
+            "sd": 0.0,
+            "min": 0.0,
+            "max": 0.0
+          },
+          "lab_lynn": {
+            "n": 3,
+            "values": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "mean": 0.0,
+            "sd": 0.0,
+            "min": 0.0,
+            "max": 0.0
+          },
+          "delta_lab_lynn_minus_final_annot": {
+            "mean": 0.0,
+            "sd": 0.0,
+            "values_by_seed": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "rare_f1_secondary": {
+          "final_annot": {
+            "n": 3,
+            "values": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "mean": 0.0,
+            "sd": 0.0,
+            "min": 0.0,
+            "max": 0.0
+          },
+          "lab_lynn": {
+            "n": 3,
+            "values": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "mean": 0.0,
+            "sd": 0.0,
+            "min": 0.0,
+            "max": 0.0
+          },
+          "delta_lab_lynn_minus_final_annot": {
+            "mean": 0.0,
+            "sd": 0.0,
+            "values_by_seed": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        }
+      }
+    },
+    "aligned_Astar": {
+      "group": "2_aligned_30ep_HGTConv",
+      "seeds": [
+        0,
+        1,
+        42
+      ],
+      "metrics": {
+        "ari": {
+          "final_annot": {
+            "n": 3,
+            "values": [
+              0.20576622591758295,
+              0.19762258311068098,
+              0.18770360248521645
+            ],
+            "mean": 0.19703080383782678,
+            "sd": 0.009045841218245197,
+            "min": 0.18770360248521645,
+            "max": 0.20576622591758295
+          },
+          "lab_lynn": {
+            "n": 3,
+            "values": [
+              0.2155074735458594,
+              0.20881738608420314,
+              0.1978856643692701
+            ],
+            "mean": 0.20740350799977755,
+            "sd": 0.008895579131919733,
+            "min": 0.1978856643692701,
+            "max": 0.2155074735458594
+          },
+          "delta_lab_lynn_minus_final_annot": {
+            "mean": 0.01037270416195075,
+            "sd": 0.0007452946692513257,
+            "values_by_seed": [
+              0.00974124762827644,
+              0.011194802973522155,
+              0.010182061884053656
+            ]
+          }
+        },
+        "nmi": {
+          "final_annot": {
+            "n": 3,
+            "values": [
+              0.2842728274816857,
+              0.27170028685905606,
+              0.26931234794045966
+            ],
+            "mean": 0.2750951540937338,
+            "sd": 0.00803727750433423,
+            "min": 0.26931234794045966,
+            "max": 0.2842728274816857
+          },
+          "lab_lynn": {
+            "n": 3,
+            "values": [
+              0.2885216975555035,
+              0.2764856649088205,
+              0.27380797888539016
+            ],
+            "mean": 0.27960511378323805,
+            "sd": 0.007837193390231558,
+            "min": 0.27380797888539016,
+            "max": 0.2885216975555035
+          },
+          "delta_lab_lynn_minus_final_annot": {
+            "mean": 0.004509959689504239,
+            "sd": 0.00026854084745971075,
+            "values_by_seed": [
+              0.004248870073817801,
+              0.004785378049764422,
+              0.004495630944930495
+            ]
+          }
+        },
+        "boundary_f1": {
+          "final_annot": {
+            "n": 3,
+            "values": [
+              0.6036025429715093,
+              0.5993694604723098,
+              0.5829026317352819
+            ],
+            "mean": 0.5952915450597003,
+            "sd": 0.010935887109934041,
+            "min": 0.5829026317352819,
+            "max": 0.6036025429715093
+          },
+          "lab_lynn": {
+            "n": 3,
+            "values": [
+              0.6054073368270605,
+              0.6045139933794764,
+              0.586403798761796
+            ],
+            "mean": 0.5987750429894443,
+            "sd": 0.010723118876237728,
+            "min": 0.586403798761796,
+            "max": 0.6054073368270605
+          },
+          "delta_lab_lynn_minus_final_annot": {
+            "mean": 0.003483497929744006,
+            "sd": 0.0016699396339259717,
+            "values_by_seed": [
+              0.0018047938555512122,
+              0.005144532907166655,
+              0.0035011670265141515
+            ]
+          }
+        },
+        "rare_f1_primary": {
+          "final_annot": {
+            "n": 3,
+            "values": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "mean": 0.0,
+            "sd": 0.0,
+            "min": 0.0,
+            "max": 0.0
+          },
+          "lab_lynn": {
+            "n": 3,
+            "values": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "mean": 0.0,
+            "sd": 0.0,
+            "min": 0.0,
+            "max": 0.0
+          },
+          "delta_lab_lynn_minus_final_annot": {
+            "mean": 0.0,
+            "sd": 0.0,
+            "values_by_seed": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "rare_f1_secondary": {
+          "final_annot": {
+            "n": 3,
+            "values": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "mean": 0.0,
+            "sd": 0.0,
+            "min": 0.0,
+            "max": 0.0
+          },
+          "lab_lynn": {
+            "n": 3,
+            "values": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "mean": 0.0,
+            "sd": 0.0,
+            "min": 0.0,
+            "max": 0.0
+          },
+          "delta_lab_lynn_minus_final_annot": {
+            "mean": 0.0,
+            "sd": 0.0,
+            "values_by_seed": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        }
+      }
+    },
+    "aligned_B0": {
+      "group": "2_aligned_30ep_HGTConv",
+      "seeds": [
+        0,
+        1,
+        42
+      ],
+      "metrics": {
+        "ari": {
+          "final_annot": {
+            "n": 3,
+            "values": [
+              0.06128274755966432,
+              0.1470135842102322,
+              0.029767027463103838
+            ],
+            "mean": 0.07935445307766678,
+            "sd": 0.06067642600311465,
+            "min": 0.029767027463103838,
+            "max": 0.1470135842102322
+          },
+          "lab_lynn": {
+            "n": 3,
+            "values": [
+              0.06263057676565738,
+              0.1507439499204339,
+              0.03147693224568543
+            ],
+            "mean": 0.08161715297725891,
+            "sd": 0.06185889534607296,
+            "min": 0.03147693224568543,
+            "max": 0.1507439499204339
+          },
+          "delta_lab_lynn_minus_final_annot": {
+            "mean": 0.0022626998995921217,
+            "sd": 0.0012838640424572682,
+            "values_by_seed": [
+              0.0013478292059930577,
+              0.0037303657102017163,
+              0.0017099047825815915
+            ]
+          }
+        },
+        "nmi": {
+          "final_annot": {
+            "n": 3,
+            "values": [
+              0.1135720377795462,
+              0.2218338491431139,
+              0.06668775955846712
+            ],
+            "mean": 0.13403121549370908,
+            "sd": 0.0795707907646178,
+            "min": 0.06668775955846712,
+            "max": 0.2218338491431139
+          },
+          "lab_lynn": {
+            "n": 3,
+            "values": [
+              0.11488769675955675,
+              0.22529132115578743,
+              0.06786777536271374
+            ],
+            "mean": 0.13601559775935265,
+            "sd": 0.08081048411566952,
+            "min": 0.06786777536271374,
+            "max": 0.22529132115578743
+          },
+          "delta_lab_lynn_minus_final_annot": {
+            "mean": 0.0019843822656435603,
+            "sd": 0.0012775346648472672,
+            "values_by_seed": [
+              0.0013156589800105423,
+              0.003457472012673518,
+              0.0011800158042466202
+            ]
+          }
+        },
+        "boundary_f1": {
+          "final_annot": {
+            "n": 3,
+            "values": [
+              0.5569667538289129,
+              0.5756777691711852,
+              0.5335234022333096
+            ],
+            "mean": 0.555389308411136,
+            "sd": 0.021121408890455513,
+            "min": 0.5335234022333096,
+            "max": 0.5756777691711852
+          },
+          "lab_lynn": {
+            "n": 3,
+            "values": [
+              0.5514608859566447,
+              0.5715478115707653,
+              0.5280828816729819
+            ],
+            "mean": 0.550363859733464,
+            "sd": 0.02175322120182585,
+            "min": 0.5280828816729819,
+            "max": 0.5715478115707653
+          },
+          "delta_lab_lynn_minus_final_annot": {
+            "mean": -0.005025448677671962,
+            "sd": 0.0007762060099438871,
+            "values_by_seed": [
+              -0.005505867872268255,
+              -0.004129957600419898,
+              -0.005440520560327733
+            ]
+          }
+        },
+        "rare_f1_primary": {
+          "final_annot": {
+            "n": 3,
+            "values": [
+              0.17302798982188294,
+              0.0,
+              0.004618937644341801
+            ],
+            "mean": 0.05921564248874158,
+            "sd": 0.09859143700317126,
+            "min": 0.0,
+            "max": 0.17302798982188294
+          },
+          "lab_lynn": {
+            "n": 3,
+            "values": [
+              0.16119402985074627,
+              0.0,
+              0.005333333333333333
+            ],
+            "mean": 0.05550912106135986,
+            "sd": 0.09156465513765016,
+            "min": 0.0,
+            "max": 0.16119402985074627
+          },
+          "delta_lab_lynn_minus_final_annot": {
+            "mean": -0.0037065214273817146,
+            "sd": 0.0070476260727991066,
+            "values_by_seed": [
+              -0.011833959971136676,
+              0.0,
+              0.0007143956889915318
+            ]
+          }
+        },
+        "rare_f1_secondary": {
+          "final_annot": {
+            "n": 3,
+            "values": [
+              0.17302798982188294,
+              0.0,
+              0.004618937644341801
+            ],
+            "mean": 0.05921564248874158,
+            "sd": 0.09859143700317126,
+            "min": 0.0,
+            "max": 0.17302798982188294
+          },
+          "lab_lynn": {
+            "n": 3,
+            "values": [
+              0.16119402985074627,
+              0.0,
+              0.005333333333333333
+            ],
+            "mean": 0.05550912106135986,
+            "sd": 0.09156465513765016,
+            "min": 0.0,
+            "max": 0.16119402985074627
+          },
+          "delta_lab_lynn_minus_final_annot": {
+            "mean": -0.0037065214273817146,
+            "sd": 0.0070476260727991066,
+            "values_by_seed": [
+              -0.011833959971136676,
+              0.0,
+              0.0007143956889915318
+            ]
+          }
+        }
+      }
+    },
+    "C1_default": {
+      "group": "3_aligned_prototype_C1_D0",
+      "seeds": [
+        0,
+        1,
+        42
+      ],
+      "metrics": {
+        "ari": {
+          "final_annot": {
+            "n": 3,
+            "values": [
+              0.09757364348467804,
+              0.07676058115591412,
+              0.1373107443926825
+            ],
+            "mean": 0.10388165634442488,
+            "sd": 0.030764002286420296,
+            "min": 0.07676058115591412,
+            "max": 0.1373107443926825
+          },
+          "lab_lynn": {
+            "n": 3,
+            "values": [
+              0.10377552710779192,
+              0.08158046525351229,
+              0.14152392124275404
+            ],
+            "mean": 0.10895997120135274,
+            "sd": 0.030306159842563095,
+            "min": 0.08158046525351229,
+            "max": 0.14152392124275404
+          },
+          "delta_lab_lynn_minus_final_annot": {
+            "mean": 0.005078314856927858,
+            "sd": 0.0010192293658995166,
+            "values_by_seed": [
+              0.006201883623113885,
+              0.004819884097598162,
+              0.004213176850071526
+            ]
+          }
+        },
+        "nmi": {
+          "final_annot": {
+            "n": 3,
+            "values": [
+              0.17586486473337193,
+              0.12745571647385429,
+              0.19633216308788884
+            ],
+            "mean": 0.16655091476503836,
+            "sd": 0.035370234273375316,
+            "min": 0.12745571647385429,
+            "max": 0.19633216308788884
+          },
+          "lab_lynn": {
+            "n": 3,
+            "values": [
+              0.1777034004859117,
+              0.1303620980575386,
+              0.1982322457704078
+            ],
+            "mean": 0.16876591477128602,
+            "sd": 0.03480658308159571,
+            "min": 0.1303620980575386,
+            "max": 0.1982322457704078
+          },
+          "delta_lab_lynn_minus_final_annot": {
+            "mean": 0.0022150000062476824,
+            "sd": 0.0005995443022509127,
+            "values_by_seed": [
+              0.0018385357525397827,
+              0.0029063815836843088,
+              0.0019000826825189554
+            ]
+          }
+        },
+        "boundary_f1": {
+          "final_annot": {
+            "n": 3,
+            "values": [
+              0.5298120544394037,
+              0.32001273682534626,
+              0.5551273817169771
+            ],
+            "mean": 0.46831739099390896,
+            "sd": 0.12905781373026357,
+            "min": 0.32001273682534626,
+            "max": 0.5551273817169771
+          },
+          "lab_lynn": {
+            "n": 3,
+            "values": [
+              0.52882096069869,
+              0.3228206372311176,
+              0.5522501081782778
+            ],
+            "mean": 0.46796390203602845,
+            "sd": 0.1262424521568574,
+            "min": 0.3228206372311176,
+            "max": 0.5522501081782778
+          },
+          "delta_lab_lynn_minus_final_annot": {
+            "mean": -0.00035348895788054707,
+            "sd": 0.0028957219460854053,
+            "values_by_seed": [
+              -0.000991093740713711,
+              0.0028079004057713353,
+              -0.0028772735386992654
+            ]
+          }
+        },
+        "rare_f1_primary": {
+          "final_annot": {
+            "n": 3,
+            "values": [
+              0.004597701149425287,
+              0.004784688995215311,
+              0.0
+            ],
+            "mean": 0.003127463381546866,
+            "sd": 0.0027100759243618463,
+            "min": 0.0,
+            "max": 0.004784688995215311
+          },
+          "lab_lynn": {
+            "n": 3,
+            "values": [
+              0.005305039787798408,
+              0.005555555555555556,
+              0.0
+            ],
+            "mean": 0.0036201984477846547,
+            "sd": 0.0031376849966943073,
+            "min": 0.0,
+            "max": 0.005555555555555556
+          },
+          "delta_lab_lynn_minus_final_annot": {
+            "mean": 0.0004927350662377886,
+            "sd": 0.00042790166316880997,
+            "values_by_seed": [
+              0.0007073386383731209,
+              0.000770866560340245,
+              0.0
+            ]
+          }
+        },
+        "rare_f1_secondary": {
+          "final_annot": {
+            "n": 3,
+            "values": [
+              0.004597701149425287,
+              0.004784688995215311,
+              0.0
+            ],
+            "mean": 0.003127463381546866,
+            "sd": 0.0027100759243618463,
+            "min": 0.0,
+            "max": 0.004784688995215311
+          },
+          "lab_lynn": {
+            "n": 3,
+            "values": [
+              0.005305039787798408,
+              0.005555555555555556,
+              0.0
+            ],
+            "mean": 0.0036201984477846547,
+            "sd": 0.0031376849966943073,
+            "min": 0.0,
+            "max": 0.005555555555555556
+          },
+          "delta_lab_lynn_minus_final_annot": {
+            "mean": 0.0004927350662377886,
+            "sd": 0.00042790166316880997,
+            "values_by_seed": [
+              0.0007073386383731209,
+              0.000770866560340245,
+              0.0
+            ]
+          }
+        }
+      }
+    },
+    "C1_center_quantile": {
+      "group": "3_aligned_prototype_C1_D0",
+      "seeds": [
+        0,
+        1,
+        42
+      ],
+      "metrics": {
+        "ari": {
+          "final_annot": {
+            "n": 3,
+            "values": [
+              0.19270962499574673,
+              0.20166085403421113,
+              0.19560158971493843
+            ],
+            "mean": 0.19665735624829875,
+            "sd": 0.004568052928161501,
+            "min": 0.19270962499574673,
+            "max": 0.20166085403421113
+          },
+          "lab_lynn": {
+            "n": 3,
+            "values": [
+              0.20126234408889823,
+              0.2132363905523699,
+              0.20746246192839646
+            ],
+            "mean": 0.20732039885655484,
+            "sd": 0.005988287202082944,
+            "min": 0.20126234408889823,
+            "max": 0.2132363905523699
+          },
+          "delta_lab_lynn_minus_final_annot": {
+            "mean": 0.010663042608256096,
+            "sd": 0.0018331538720346252,
+            "values_by_seed": [
+              0.0085527190931515,
+              0.011575536518158763,
+              0.011860872213458024
+            ]
+          }
+        },
+        "nmi": {
+          "final_annot": {
+            "n": 3,
+            "values": [
+              0.25905038820955023,
+              0.26122238619603394,
+              0.25954581979338154
+            ],
+            "mean": 0.25993953139965525,
+            "sd": 0.0011382664165336177,
+            "min": 0.25905038820955023,
+            "max": 0.26122238619603394
+          },
+          "lab_lynn": {
+            "n": 3,
+            "values": [
+              0.26314888121661645,
+              0.26603062165332875,
+              0.26434372482411733
+            ],
+            "mean": 0.2645077425646875,
+            "sd": 0.001447854740836251,
+            "min": 0.26314888121661645,
+            "max": 0.26603062165332875
+          },
+          "delta_lab_lynn_minus_final_annot": {
+            "mean": 0.0045682111650322725,
+            "sd": 0.00040682064889886185,
+            "values_by_seed": [
+              0.004098493007066217,
+              0.004808235457294807,
+              0.004797905030735794
+            ]
+          }
+        },
+        "boundary_f1": {
+          "final_annot": {
+            "n": 3,
+            "values": [
+              0.6000907338096858,
+              0.61693428926942,
+              0.6066865671641791
+            ],
+            "mean": 0.6079038634144283,
+            "sd": 0.00848750244488554,
+            "min": 0.6000907338096858,
+            "max": 0.61693428926942
+          },
+          "lab_lynn": {
+            "n": 3,
+            "values": [
+              0.6015598119050349,
+              0.6219051615610575,
+              0.6119366920381781
+            ],
+            "mean": 0.6118005551680902,
+            "sd": 0.010173358004710243,
+            "min": 0.6015598119050349,
+            "max": 0.6219051615610575
+          },
+          "delta_lab_lynn_minus_final_annot": {
+            "mean": 0.0038966917536618815,
+            "sd": 0.0021070065393132636,
+            "values_by_seed": [
+              0.00146907809534913,
+              0.004970872291637507,
+              0.005250124873999007
+            ]
+          }
+        },
+        "rare_f1_primary": {
+          "final_annot": {
+            "n": 3,
+            "values": [
+              0.037037037037037035,
+              0.0,
+              0.0
+            ],
+            "mean": 0.012345679012345678,
+            "sd": 0.021383343303319473,
+            "min": 0.0,
+            "max": 0.037037037037037035
+          },
+          "lab_lynn": {
+            "n": 3,
+            "values": [
+              0.0374331550802139,
+              0.0,
+              0.0
+            ],
+            "mean": 0.0124777183600713,
+            "sd": 0.021612042162178505,
+            "min": 0.0,
+            "max": 0.0374331550802139
+          },
+          "delta_lab_lynn_minus_final_annot": {
+            "mean": 0.0001320393477256219,
+            "sd": 0.00022869885885903126,
+            "values_by_seed": [
+              0.0003961180431768657,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "rare_f1_secondary": {
+          "final_annot": {
+            "n": 3,
+            "values": [
+              0.037037037037037035,
+              0.0,
+              0.0
+            ],
+            "mean": 0.012345679012345678,
+            "sd": 0.021383343303319473,
+            "min": 0.0,
+            "max": 0.037037037037037035
+          },
+          "lab_lynn": {
+            "n": 3,
+            "values": [
+              0.0374331550802139,
+              0.0,
+              0.0
+            ],
+            "mean": 0.0124777183600713,
+            "sd": 0.021612042162178505,
+            "min": 0.0,
+            "max": 0.0374331550802139
+          },
+          "delta_lab_lynn_minus_final_annot": {
+            "mean": 0.0001320393477256219,
+            "sd": 0.00022869885885903126,
+            "values_by_seed": [
+              0.0003961180431768657,
+              0.0,
+              0.0
+            ]
+          }
+        }
+      }
+    },
+    "C1_confident_quantile": {
+      "group": "3_aligned_prototype_C1_D0",
+      "seeds": [
+        0,
+        1,
+        42
+      ],
+      "metrics": {
+        "ari": {
+          "final_annot": {
+            "n": 3,
+            "values": [
+              0.15489751488357648,
+              0.17341793715618478,
+              0.1796523320778362
+            ],
+            "mean": 0.16932259470586583,
+            "sd": 0.01287552390853835,
+            "min": 0.15489751488357648,
+            "max": 0.1796523320778362
+          },
+          "lab_lynn": {
+            "n": 3,
+            "values": [
+              0.16217442375362448,
+              0.18410605326737384,
+              0.19167931769287685
+            ],
+            "mean": 0.1793199315712917,
+            "sd": 0.01532367163113703,
+            "min": 0.16217442375362448,
+            "max": 0.19167931769287685
+          },
+          "delta_lab_lynn_minus_final_annot": {
+            "mean": 0.009997336865425902,
+            "sd": 0.0024492221715501448,
+            "values_by_seed": [
+              0.0072769088700480045,
+              0.010688116111189055,
+              0.012026985615040647
+            ]
+          }
+        },
+        "nmi": {
+          "final_annot": {
+            "n": 3,
+            "values": [
+              0.20508353856388406,
+              0.2289900120469114,
+              0.22784611284681
+            ],
+            "mean": 0.22063988781920182,
+            "sd": 0.01348432897700391,
+            "min": 0.20508353856388406,
+            "max": 0.2289900120469114
+          },
+          "lab_lynn": {
+            "n": 3,
+            "values": [
+              0.2084525442065596,
+              0.23349631320209027,
+              0.23220633509243177
+            ],
+            "mean": 0.22471839750036052,
+            "sd": 0.01410140058336196,
+            "min": 0.2084525442065596,
+            "max": 0.23349631320209027
+          },
+          "delta_lab_lynn_minus_final_annot": {
+            "mean": 0.004078509681158721,
+            "sd": 0.0006187743913756552,
+            "values_by_seed": [
+              0.003369005642675532,
+              0.00450630115517886,
+              0.00436022224562177
+            ]
+          }
+        },
+        "boundary_f1": {
+          "final_annot": {
+            "n": 3,
+            "values": [
+              0.5847918637653737,
+              0.6041755954203147,
+              0.6127062046920486
+            ],
+            "mean": 0.6005578879592457,
+            "sd": 0.01430449100101311,
+            "min": 0.5847918637653737,
+            "max": 0.6127062046920486
+          },
+          "lab_lynn": {
+            "n": 3,
+            "values": [
+              0.5866235941612826,
+              0.6090351366424986,
+              0.6175604687409803
+            ],
+            "mean": 0.604406399848254,
+            "sd": 0.015979407230018953,
+            "min": 0.5866235941612826,
+            "max": 0.6175604687409803
+          },
+          "delta_lab_lynn_minus_final_annot": {
+            "mean": 0.0038485118890081438,
+            "sd": 0.0017465859999782768,
+            "values_by_seed": [
+              0.0018317303959088926,
+              0.004859541222183905,
+              0.0048542640489316335
+            ]
+          }
+        },
+        "rare_f1_primary": {
+          "final_annot": {
+            "n": 3,
+            "values": [
+              0.07835051546391752,
+              0.0,
+              0.0316622691292876
+            ],
+            "mean": 0.03667092819773504,
+            "sd": 0.039414665006991374,
+            "min": 0.0,
+            "max": 0.07835051546391752
+          },
+          "lab_lynn": {
+            "n": 3,
+            "values": [
+              0.08430913348946135,
+              0.0,
+              0.037383177570093455
+            ],
+            "mean": 0.04056410368651827,
+            "sd": 0.04224448148166301,
+            "min": 0.0,
+            "max": 0.08430913348946135
+          },
+          "delta_lab_lynn_minus_final_annot": {
+            "mean": 0.003893175488783228,
+            "sd": 0.003373683150729477,
+            "values_by_seed": [
+              0.00595861802554383,
+              0.0,
+              0.005720908440805854
+            ]
+          }
+        },
+        "rare_f1_secondary": {
+          "final_annot": {
+            "n": 3,
+            "values": [
+              0.025157232704402517,
+              0.0,
+              0.0316622691292876
+            ],
+            "mean": 0.01893983394456337,
+            "sd": 0.016721748027882632,
+            "min": 0.0,
+            "max": 0.0316622691292876
+          },
+          "lab_lynn": {
+            "n": 3,
+            "values": [
+              0.03076923076923077,
+              0.0,
+              0.037383177570093455
+            ],
+            "mean": 0.022717469446441412,
+            "sd": 0.01994990317291439,
+            "min": 0.0,
+            "max": 0.037383177570093455
+          },
+          "delta_lab_lynn_minus_final_annot": {
+            "mean": 0.0037776355018780358,
+            "sd": 0.0032719814877663787,
+            "values_by_seed": [
+              0.005611998064828254,
+              0.0,
+              0.005720908440805854
+            ]
+          }
+        }
+      }
+    },
+    "D0_center_quantile": {
+      "group": "3_aligned_prototype_C1_D0",
+      "seeds": [
+        0,
+        1,
+        42
+      ],
+      "metrics": {
+        "ari": {
+          "final_annot": {
+            "n": 3,
+            "values": [
+              0.12622019286741523,
+              0.1480026265060262,
+              0.007831471000889592
+            ],
+            "mean": 0.09401809679144367,
+            "sd": 0.07543022903767344,
+            "min": 0.007831471000889592,
+            "max": 0.1480026265060262
+          },
+          "lab_lynn": {
+            "n": 3,
+            "values": [
+              0.1290818803035722,
+              0.15420929213777873,
+              0.008521663095288916
+            ],
+            "mean": 0.09727094517887995,
+            "sd": 0.07787922065054366,
+            "min": 0.008521663095288916,
+            "max": 0.15420929213777873
+          },
+          "delta_lab_lynn_minus_final_annot": {
+            "mean": 0.003252848387436279,
+            "sd": 0.0027789611799076772,
+            "values_by_seed": [
+              0.0028616874361569733,
+              0.006206665631752539,
+              0.0006901920943993244
+            ]
+          }
+        },
+        "nmi": {
+          "final_annot": {
+            "n": 3,
+            "values": [
+              0.1691696283904002,
+              0.2327433022656908,
+              0.023269729965936067
+            ],
+            "mean": 0.1417275535406757,
+            "sd": 0.10739923173397728,
+            "min": 0.023269729965936067,
+            "max": 0.2327433022656908
+          },
+          "lab_lynn": {
+            "n": 3,
+            "values": [
+              0.1716537568648755,
+              0.23586983323095775,
+              0.022684050817467282
+            ],
+            "mean": 0.1434025469711002,
+            "sd": 0.10936472283675223,
+            "min": 0.022684050817467282,
+            "max": 0.23586983323095775
+          },
+          "delta_lab_lynn_minus_final_annot": {
+            "mean": 0.001674993430424492,
+            "sd": 0.00198397344280709,
+            "values_by_seed": [
+              0.0024841284744752945,
+              0.003126530965266966,
+              -0.0005856791484687845
+            ]
+          }
+        },
+        "boundary_f1": {
+          "final_annot": {
+            "n": 3,
+            "values": [
+              0.5832053505078029,
+              0.5950901803607215,
+              0.5478617889929418
+            ],
+            "mean": 0.5753857732871553,
+            "sd": 0.02456602488660494,
+            "min": 0.5478617889929418,
+            "max": 0.5950901803607215
+          },
+          "lab_lynn": {
+            "n": 3,
+            "values": [
+              0.5772174696082846,
+              0.5919854280510018,
+              0.5404776313951865
+            ],
+            "mean": 0.5698935096848242,
+            "sd": 0.026523453221715797,
+            "min": 0.5404776313951865,
+            "max": 0.5919854280510018
+          },
+          "delta_lab_lynn_minus_final_annot": {
+            "mean": -0.005492263602331089,
+            "sd": 0.0021823278359976955,
+            "values_by_seed": [
+              -0.005987880899518294,
+              -0.0031047523097196272,
+              -0.0073841575977553475
+            ]
+          }
+        },
+        "rare_f1_primary": {
+          "final_annot": {
+            "n": 3,
+            "values": [
+              0.0853932584269663,
+              0.02654867256637168,
+              0.0
+            ],
+            "mean": 0.03731397699777932,
+            "sd": 0.04370264272122827,
+            "min": 0.0,
+            "max": 0.0853932584269663
+          },
+          "lab_lynn": {
+            "n": 3,
+            "values": [
+              0.06718346253229975,
+              0.030456852791878174,
+              0.0
+            ],
+            "mean": 0.03254677177472597,
+            "sd": 0.03364045526554867,
+            "min": 0.0,
+            "max": 0.06718346253229975
+          },
+          "delta_lab_lynn_minus_final_annot": {
+            "mean": -0.004767205223053353,
+            "sd": 0.011804486483628444,
+            "values_by_seed": [
+              -0.01820979589466655,
+              0.003908180225506493,
+              0.0
+            ]
+          }
+        },
+        "rare_f1_secondary": {
+          "final_annot": {
+            "n": 3,
+            "values": [
+              0.0853932584269663,
+              0.0,
+              0.0
+            ],
+            "mean": 0.028464419475655433,
+            "sd": 0.04930182073978827,
+            "min": 0.0,
+            "max": 0.0853932584269663
+          },
+          "lab_lynn": {
+            "n": 3,
+            "values": [
+              0.06718346253229975,
+              0.0,
+              0.0
+            ],
+            "mean": 0.022394487510766583,
+            "sd": 0.03878839017811439,
+            "min": 0.0,
+            "max": 0.06718346253229975
+          },
+          "delta_lab_lynn_minus_final_annot": {
+            "mean": -0.00606993196488885,
+            "sd": 0.010513430561673873,
+            "values_by_seed": [
+              -0.01820979589466655,
+              0.0,
+              0.0
+            ]
+          }
+        }
+      }
+    },
+    "SpatialGlue_res0.9": {
+      "group": "4_spatialglue_multimodal_res0.9",
+      "seeds": [
+        0,
+        1,
+        42
+      ],
+      "metrics": {
+        "ari": {
+          "final_annot": {
+            "n": 3,
+            "values": [
+              0.22286458885958021,
+              0.2438986778818243,
+              0.2278439244354832
+            ],
+            "mean": 0.2315357303922959,
+            "sd": 0.01099228359650489,
+            "min": 0.22286458885958021,
+            "max": 0.2438986778818243
+          },
+          "lab_lynn": {
+            "n": 3,
+            "values": [
+              0.21968307241109022,
+              0.2415538465966075,
+              0.22182653077014117
+            ],
+            "mean": 0.22768781659261295,
+            "sd": 0.01205606463519518,
+            "min": 0.21968307241109022,
+            "max": 0.2415538465966075
+          },
+          "delta_lab_lynn_minus_final_annot": {
+            "mean": -0.0038479137996829393,
+            "sd": 0.0019248357543529663,
+            "values_by_seed": [
+              -0.0031815164484899905,
+              -0.0023448312852167863,
+              -0.006017393665342041
+            ]
+          }
+        },
+        "nmi": {
+          "final_annot": {
+            "n": 3,
+            "values": [
+              0.36471133281829893,
+              0.3891420319054833,
+              0.36386396095324713
+            ],
+            "mean": 0.37257244189234306,
+            "sd": 0.014355939351783512,
+            "min": 0.36386396095324713,
+            "max": 0.3891420319054833
+          },
+          "lab_lynn": {
+            "n": 3,
+            "values": [
+              0.3599276422554072,
+              0.3860011164219537,
+              0.3565694702086111
+            ],
+            "mean": 0.3674994096286573,
+            "sd": 0.016110685757372442,
+            "min": 0.3565694702086111,
+            "max": 0.3860011164219537
+          },
+          "delta_lab_lynn_minus_final_annot": {
+            "mean": -0.005073032263685791,
+            "sd": 0.002091849857729459,
+            "values_by_seed": [
+              -0.00478369056289174,
+              -0.0031409154835295716,
+              -0.007294490744636062
+            ]
+          }
+        },
+        "boundary_f1": {
+          "final_annot": {
+            "n": 3,
+            "values": [
+              0.5749552979177481,
+              0.5874992622321903,
+              0.5705854579792257
+            ],
+            "mean": 0.5776800060430546,
+            "sd": 0.008779932764718917,
+            "min": 0.5705854579792257,
+            "max": 0.5874992622321903
+          },
+          "lab_lynn": {
+            "n": 3,
+            "values": [
+              0.5660113178927717,
+              0.5801636113930854,
+              0.5593503701934559
+            ],
+            "mean": 0.568508433159771,
+            "sd": 0.010628943541152102,
+            "min": 0.5593503701934559,
+            "max": 0.5801636113930854
+          },
+          "delta_lab_lynn_minus_final_annot": {
+            "mean": -0.009171572883283704,
+            "sd": 0.00195965583894674,
+            "values_by_seed": [
+              -0.008943980024976428,
+              -0.0073356508391049235,
+              -0.01123508778576976
+            ]
+          }
+        },
+        "rare_f1_primary": {
+          "final_annot": {
+            "n": 3,
+            "values": [
+              0.16853932584269662,
+              0.18474758324382384,
+              0.022130013831258646
+            ],
+            "mean": 0.12513897430592638,
+            "sd": 0.08957572972378758,
+            "min": 0.022130013831258646,
+            "max": 0.18474758324382384
+          },
+          "lab_lynn": {
+            "n": 3,
+            "values": [
+              0.14984709480122324,
+              0.17869415807560138,
+              0.02406015037593985
+            ],
+            "mean": 0.11753380108425482,
+            "sd": 0.08222548751721724,
+            "min": 0.02406015037593985,
+            "max": 0.17869415807560138
+          },
+          "delta_lab_lynn_minus_final_annot": {
+            "mean": -0.007605173221671548,
+            "sd": 0.010398387025431258,
+            "values_by_seed": [
+              -0.018692231041473384,
+              -0.006053425168222465,
+              0.0019301365446812054
+            ]
+          }
+        },
+        "rare_f1_secondary": {
+          "final_annot": {
+            "n": 3,
+            "values": [
+              0.16853932584269662,
+              0.21813403416557162,
+              0.02857142857142857
+            ],
+            "mean": 0.13841492952656562,
+            "sd": 0.09830617884939204,
+            "min": 0.02857142857142857,
+            "max": 0.21813403416557162
+          },
+          "lab_lynn": {
+            "n": 3,
+            "values": [
+              0.14984709480122324,
+              0.21337126600284495,
+              0.03187250996015936
+            ],
+            "mean": 0.13169695692140918,
+            "sd": 0.09210059847825514,
+            "min": 0.03187250996015936,
+            "max": 0.21337126600284495
+          },
+          "delta_lab_lynn_minus_final_annot": {
+            "mean": -0.00671797260515642,
+            "sd": 0.011126255714386406,
+            "values_by_seed": [
+              -0.018692231041473384,
+              -0.004762768162726666,
+              0.0033010813887307915
+            ]
+          }
+        }
+      }
+    }
+  },
+  "paired_contrasts": {
+    "default_B_minus_A": {
+      "ari": {
+        "final_annot": {
+          "mean": -0.00023865206426076924,
+          "sd": 0.000526736230390411,
+          "values_by_seed": [
+            0.00019163073606753844,
+            -0.0008260750651146731,
+            -8.151186373517305e-05
+          ],
+          "all_strictly_positive": false,
+          "all_strictly_negative": false
+        },
+        "lab_lynn": {
+          "mean": -0.00023979311183865612,
+          "sd": 0.0004902924855700699,
+          "values_by_seed": [
+            0.00016335527795530158,
+            -0.0007855914390410002,
+            -9.714317443026976e-05
+          ],
+          "all_strictly_positive": false,
+          "all_strictly_negative": false
+        },
+        "delta_contrast_shift": -1.1410475778868832e-06
+      },
+      "nmi": {
+        "final_annot": {
+          "mean": -0.0005124051353427675,
+          "sd": 0.0005768442724822993,
+          "values_by_seed": [
+            -0.0005936242765076649,
+            -0.0010443354350112566,
+            0.00010074430549061875
+          ],
+          "all_strictly_positive": false,
+          "all_strictly_negative": false
+        },
+        "lab_lynn": {
+          "mean": -0.000515497544355481,
+          "sd": 0.0005703848976500844,
+          "values_by_seed": [
+            -0.0006200182878371985,
+            -0.0010263938933450234,
+            9.991954811577886e-05
+          ],
+          "all_strictly_positive": false,
+          "all_strictly_negative": false
+        },
+        "delta_contrast_shift": -3.0924090127134587e-06
+      },
+      "boundary_f1": {
+        "final_annot": {
+          "mean": -0.0002525830674388052,
+          "sd": 0.0007374262023970462,
+          "values_by_seed": [
+            0.0005472365021690351,
+            -0.000399483176467319,
+            -0.0009055025280181317
+          ],
+          "all_strictly_positive": false,
+          "all_strictly_negative": false
+        },
+        "lab_lynn": {
+          "mean": -0.00029913528167646586,
+          "sd": 0.000675117544623906,
+          "values_by_seed": [
+            0.00042199042982804524,
+            -0.00040324740100095013,
+            -0.0009161488738564927
+          ],
+          "all_strictly_positive": false,
+          "all_strictly_negative": false
+        },
+        "delta_contrast_shift": -4.655221423766065e-05
+      },
+      "rare_f1_primary": {
+        "final_annot": {
+          "mean": 0.0,
+          "sd": 0.0,
+          "values_by_seed": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "all_strictly_positive": false,
+          "all_strictly_negative": false
+        },
+        "lab_lynn": {
+          "mean": 0.0,
+          "sd": 0.0,
+          "values_by_seed": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "all_strictly_positive": false,
+          "all_strictly_negative": false
+        },
+        "delta_contrast_shift": 0.0
+      },
+      "rare_f1_secondary": {
+        "final_annot": {
+          "mean": 0.0,
+          "sd": 0.0,
+          "values_by_seed": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "all_strictly_positive": false,
+          "all_strictly_negative": false
+        },
+        "lab_lynn": {
+          "mean": 0.0,
+          "sd": 0.0,
+          "values_by_seed": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "all_strictly_positive": false,
+          "all_strictly_negative": false
+        },
+        "delta_contrast_shift": 0.0
+      }
+    },
+    "aligned_B0_minus_Astar": {
+      "ari": {
+        "final_annot": {
+          "mean": -0.11767635076016002,
+          "sd": 0.05847023786996056,
+          "values_by_seed": [
+            -0.14448347835791864,
+            -0.05060899890044879,
+            -0.1579365750221126
+          ],
+          "all_strictly_positive": false,
+          "all_strictly_negative": true
+        },
+        "lab_lynn": {
+          "mean": -0.12578635502251864,
+          "sd": 0.05903013787226649,
+          "values_by_seed": [
+            -0.152876896780202,
+            -0.058073436163769226,
+            -0.16640873212358467
+          ],
+          "all_strictly_positive": false,
+          "all_strictly_negative": true
+        },
+        "delta_contrast_shift": -0.008110004262358625
+      },
+      "nmi": {
+        "final_annot": {
+          "mean": -0.14106393860002472,
+          "sd": 0.08057617734892013,
+          "values_by_seed": [
+            -0.17070078970213948,
+            -0.04986643771594215,
+            -0.20262458838199254
+          ],
+          "all_strictly_positive": false,
+          "all_strictly_negative": true
+        },
+        "lab_lynn": {
+          "mean": -0.1435895160238854,
+          "sd": 0.08163071467208591,
+          "values_by_seed": [
+            -0.17363400079594676,
+            -0.051194343753033056,
+            -0.20594020352267642
+          ],
+          "all_strictly_positive": false,
+          "all_strictly_negative": true
+        },
+        "delta_contrast_shift": -0.00252557742386067
+      },
+      "boundary_f1": {
+        "final_annot": {
+          "mean": -0.039902236648564404,
+          "sd": 0.014105600008415637,
+          "values_by_seed": [
+            -0.04663578914259636,
+            -0.023691691301124584,
+            -0.049379229501972266
+          ],
+          "all_strictly_positive": false,
+          "all_strictly_negative": true
+        },
+        "lab_lynn": {
+          "mean": -0.04841118325598037,
+          "sd": 0.013553414365154951,
+          "values_by_seed": [
+            -0.05394645087041583,
+            -0.03296618180871114,
+            -0.05832091708881415
+          ],
+          "all_strictly_positive": false,
+          "all_strictly_negative": true
+        },
+        "delta_contrast_shift": -0.008508946607415968
+      },
+      "rare_f1_primary": {
+        "final_annot": {
+          "mean": 0.05921564248874158,
+          "sd": 0.09859143700317126,
+          "values_by_seed": [
+            0.17302798982188294,
+            0.0,
+            0.004618937644341801
+          ],
+          "all_strictly_positive": false,
+          "all_strictly_negative": false
+        },
+        "lab_lynn": {
+          "mean": 0.05550912106135986,
+          "sd": 0.09156465513765016,
+          "values_by_seed": [
+            0.16119402985074627,
+            0.0,
+            0.005333333333333333
+          ],
+          "all_strictly_positive": false,
+          "all_strictly_negative": false
+        },
+        "delta_contrast_shift": -0.0037065214273817176
+      },
+      "rare_f1_secondary": {
+        "final_annot": {
+          "mean": 0.05921564248874158,
+          "sd": 0.09859143700317126,
+          "values_by_seed": [
+            0.17302798982188294,
+            0.0,
+            0.004618937644341801
+          ],
+          "all_strictly_positive": false,
+          "all_strictly_negative": false
+        },
+        "lab_lynn": {
+          "mean": 0.05550912106135986,
+          "sd": 0.09156465513765016,
+          "values_by_seed": [
+            0.16119402985074627,
+            0.0,
+            0.005333333333333333
+          ],
+          "all_strictly_positive": false,
+          "all_strictly_negative": false
+        },
+        "delta_contrast_shift": -0.0037065214273817176
+      }
+    },
+    "prototype_D0_minus_C1_center_quantile": {
+      "ari": {
+        "final_annot": {
+          "mean": -0.10263925945685509,
+          "sd": 0.07400410361104175,
+          "values_by_seed": [
+            -0.0664894321283315,
+            -0.05365822752818494,
+            -0.18777011871404883
+          ],
+          "all_strictly_positive": false,
+          "all_strictly_negative": true
+        },
+        "lab_lynn": {
+          "mean": -0.1100494536776749,
+          "sd": 0.07726257947933593,
+          "values_by_seed": [
+            -0.07218046378532603,
+            -0.05902709841459117,
+            -0.19894079883310753
+          ],
+          "all_strictly_positive": false,
+          "all_strictly_negative": true
+        },
+        "delta_contrast_shift": -0.007410194220819802
+      },
+      "nmi": {
+        "final_annot": {
+          "mean": -0.11821197785897956,
+          "sd": 0.10675622863170732,
+          "values_by_seed": [
+            -0.08988075981915003,
+            -0.028479083930343152,
+            -0.23627608982744547
+          ],
+          "all_strictly_positive": false,
+          "all_strictly_negative": true
+        },
+        "lab_lynn": {
+          "mean": -0.12110519559358734,
+          "sd": 0.10881411622605959,
+          "values_by_seed": [
+            -0.09149512435174095,
+            -0.030160788422370993,
+            -0.24165967400665006
+          ],
+          "all_strictly_positive": false,
+          "all_strictly_negative": true
+        },
+        "delta_contrast_shift": -0.002893217734607781
+      },
+      "boundary_f1": {
+        "final_annot": {
+          "mean": -0.032518090127272914,
+          "sd": 0.022916775881278918,
+          "values_by_seed": [
+            -0.01688538330188294,
+            -0.02184410890869848,
+            -0.058824778171237324
+          ],
+          "all_strictly_positive": false,
+          "all_strictly_negative": true
+        },
+        "lab_lynn": {
+          "mean": -0.04190704548326588,
+          "sd": 0.0257442813686275,
+          "values_by_seed": [
+            -0.024342342296750363,
+            -0.029919733510055613,
+            -0.07145906064299168
+          ],
+          "all_strictly_positive": false,
+          "all_strictly_negative": true
+        },
+        "delta_contrast_shift": -0.009388955355992969
+      },
+      "rare_f1_primary": {
+        "final_annot": {
+          "mean": 0.02496829798543365,
+          "sd": 0.02421681697994225,
+          "values_by_seed": [
+            0.04835622138992926,
+            0.02654867256637168,
+            0.0
+          ],
+          "all_strictly_positive": false,
+          "all_strictly_negative": false
+        },
+        "lab_lynn": {
+          "mean": 0.02006905341465467,
+          "sd": 0.017383900031336247,
+          "values_by_seed": [
+            0.029750307452085845,
+            0.030456852791878174,
+            0.0
+          ],
+          "all_strictly_positive": false,
+          "all_strictly_negative": false
+        },
+        "delta_contrast_shift": -0.004899244570778977
+      },
+      "rare_f1_secondary": {
+        "final_annot": {
+          "mean": 0.016118740463309755,
+          "sd": 0.0279184774364688,
+          "values_by_seed": [
+            0.04835622138992926,
+            0.0,
+            0.0
+          ],
+          "all_strictly_positive": false,
+          "all_strictly_negative": false
+        },
+        "lab_lynn": {
+          "mean": 0.009916769150695282,
+          "sd": 0.017176348015935892,
+          "values_by_seed": [
+            0.029750307452085845,
+            0.0,
+            0.0
+          ],
+          "all_strictly_positive": false,
+          "all_strictly_negative": false
+        },
+        "delta_contrast_shift": -0.006201971312614473
+      }
+    }
+  },
+  "ranking_stability": {
+    "ari": {
+      "final_annot_ranks": {
+        "default_A": 1,
+        "default_B_k10": 2,
+        "SpatialGlue_res0.9": 3,
+        "aligned_Astar": 4,
+        "C1_center_quantile": 5,
+        "C1_confident_quantile": 6,
+        "C1_default": 7,
+        "D0_center_quantile": 8,
+        "aligned_B0": 9
+      },
+      "lab_lynn_ranks": {
+        "default_A": 1,
+        "default_B_k10": 2,
+        "SpatialGlue_res0.9": 3,
+        "aligned_Astar": 4,
+        "C1_center_quantile": 5,
+        "C1_confident_quantile": 6,
+        "C1_default": 7,
+        "D0_center_quantile": 8,
+        "aligned_B0": 9
+      },
+      "exact_rank_order_preserved": true,
+      "spearman_rho": 1.0
+    },
+    "nmi": {
+      "final_annot_ranks": {
+        "default_A": 1,
+        "default_B_k10": 2,
+        "SpatialGlue_res0.9": 3,
+        "aligned_Astar": 4,
+        "C1_center_quantile": 5,
+        "C1_confident_quantile": 6,
+        "C1_default": 7,
+        "D0_center_quantile": 8,
+        "aligned_B0": 9
+      },
+      "lab_lynn_ranks": {
+        "default_A": 1,
+        "default_B_k10": 2,
+        "SpatialGlue_res0.9": 3,
+        "aligned_Astar": 4,
+        "C1_center_quantile": 5,
+        "C1_confident_quantile": 6,
+        "C1_default": 7,
+        "D0_center_quantile": 8,
+        "aligned_B0": 9
+      },
+      "exact_rank_order_preserved": true,
+      "spearman_rho": 1.0
+    },
+    "boundary_f1": {
+      "final_annot_ranks": {
+        "C1_center_quantile": 1,
+        "C1_confident_quantile": 2,
+        "aligned_Astar": 3,
+        "SpatialGlue_res0.9": 4,
+        "D0_center_quantile": 5,
+        "aligned_B0": 6,
+        "default_A": 7,
+        "default_B_k10": 8,
+        "C1_default": 9
+      },
+      "lab_lynn_ranks": {
+        "C1_center_quantile": 1,
+        "C1_confident_quantile": 2,
+        "aligned_Astar": 3,
+        "D0_center_quantile": 4,
+        "SpatialGlue_res0.9": 5,
+        "default_A": 6,
+        "default_B_k10": 7,
+        "aligned_B0": 8,
+        "C1_default": 9
+      },
+      "exact_rank_order_preserved": false,
+      "spearman_rho": 0.9333333333333332
+    },
+    "rare_f1_primary": {
+      "final_annot_ranks": {
+        "SpatialGlue_res0.9": 1,
+        "aligned_B0": 2,
+        "D0_center_quantile": 3,
+        "C1_confident_quantile": 4,
+        "C1_center_quantile": 5,
+        "C1_default": 6,
+        "aligned_Astar": 7,
+        "default_A": 8,
+        "default_B_k10": 9
+      },
+      "lab_lynn_ranks": {
+        "SpatialGlue_res0.9": 1,
+        "aligned_B0": 2,
+        "C1_confident_quantile": 3,
+        "D0_center_quantile": 4,
+        "C1_center_quantile": 5,
+        "C1_default": 6,
+        "aligned_Astar": 7,
+        "default_A": 8,
+        "default_B_k10": 9
+      },
+      "exact_rank_order_preserved": false,
+      "spearman_rho": 0.9827586206896554
+    },
+    "rare_f1_secondary": {
+      "final_annot_ranks": {
+        "SpatialGlue_res0.9": 1,
+        "aligned_B0": 2,
+        "D0_center_quantile": 3,
+        "C1_confident_quantile": 4,
+        "C1_center_quantile": 5,
+        "C1_default": 6,
+        "aligned_Astar": 7,
+        "default_A": 8,
+        "default_B_k10": 9
+      },
+      "lab_lynn_ranks": {
+        "SpatialGlue_res0.9": 1,
+        "aligned_B0": 2,
+        "C1_confident_quantile": 3,
+        "D0_center_quantile": 4,
+        "C1_center_quantile": 5,
+        "C1_default": 6,
+        "aligned_Astar": 7,
+        "default_A": 8,
+        "default_B_k10": 9
+      },
+      "exact_rank_order_preserved": false,
+      "spearman_rho": 0.9827586206896554
+    }
+  },
+  "runs": [
+    {
+      "group": "1_default_100ep_AB",
+      "arm": "default_A",
+      "seed": 0,
+      "run_id": "stage1_A_seed0",
+      "pred_path": "experiments/runs/stage1_A_seed0/pred.npy",
+      "final_annot": {
+        "n_clusters": 5,
+        "ari": 0.3301786901654815,
+        "nmi": 0.402621779716879,
+        "boundary_f1": 0.5531101739588824,
+        "rare_f1_primary": 0.0,
+        "rare_f1_secondary": 0.0,
+        "rare_precision_primary": 0.0,
+        "rare_recall_primary": 0.0,
+        "rare_enrichment_primary": null,
+        "n_predicted_rare_clusters_primary": 0,
+        "n_predicted_rare_spots_primary": 0,
+        "rare_tp_primary": 0
+      },
+      "lab_lynn": {
+        "n_clusters": 5,
+        "ari": 0.33765592798517285,
+        "nmi": 0.40487546797731677,
+        "boundary_f1": 0.5543391188251001,
+        "rare_f1_primary": 0.0,
+        "rare_f1_secondary": 0.0,
+        "rare_precision_primary": 0.0,
+        "rare_recall_primary": 0.0,
+        "rare_enrichment_primary": null,
+        "n_predicted_rare_clusters_primary": 0,
+        "n_predicted_rare_spots_primary": 0,
+        "rare_tp_primary": 0
+      },
+      "delta_lab_lynn_minus_final_annot": {
+        "ari": 0.00747723781969134,
+        "nmi": 0.0022536882604377584,
+        "boundary_f1": 0.0012289448662177183,
+        "rare_f1_primary": 0.0,
+        "rare_f1_secondary": 0.0
+      }
+    },
+    {
+      "group": "1_default_100ep_AB",
+      "arm": "default_A",
+      "seed": 1,
+      "run_id": "stage1_A_seed1",
+      "pred_path": "experiments/runs/stage1_A_seed1/pred.npy",
+      "final_annot": {
+        "n_clusters": 5,
+        "ari": 0.3300643322896545,
+        "nmi": 0.4024987996455572,
+        "boundary_f1": 0.5525240543034138,
+        "rare_f1_primary": 0.0,
+        "rare_f1_secondary": 0.0,
+        "rare_precision_primary": 0.0,
+        "rare_recall_primary": 0.0,
+        "rare_enrichment_primary": null,
+        "n_predicted_rare_clusters_primary": 0,
+        "n_predicted_rare_spots_primary": 0,
+        "rare_tp_primary": 0
+      },
+      "lab_lynn": {
+        "n_clusters": 5,
+        "ari": 0.3374956771941666,
+        "nmi": 0.4047174903949474,
+        "boundary_f1": 0.5537454933903058,
+        "rare_f1_primary": 0.0,
+        "rare_f1_secondary": 0.0,
+        "rare_precision_primary": 0.0,
+        "rare_recall_primary": 0.0,
+        "rare_enrichment_primary": null,
+        "n_predicted_rare_clusters_primary": 0,
+        "n_predicted_rare_spots_primary": 0,
+        "rare_tp_primary": 0
+      },
+      "delta_lab_lynn_minus_final_annot": {
+        "ari": 0.007431344904512138,
+        "nmi": 0.0022186907493902397,
+        "boundary_f1": 0.0012214390868919844,
+        "rare_f1_primary": 0.0,
+        "rare_f1_secondary": 0.0
+      }
+    },
+    {
+      "group": "1_default_100ep_AB",
+      "arm": "default_A",
+      "seed": 42,
+      "run_id": "stage1_A_seed42",
+      "pred_path": "experiments/runs/stage1_A_seed42/pred.npy",
+      "final_annot": {
+        "n_clusters": 5,
+        "ari": 0.3298212370561191,
+        "nmi": 0.4022510963300915,
+        "boundary_f1": 0.552652414885194,
+        "rare_f1_primary": 0.0,
+        "rare_f1_secondary": 0.0,
+        "rare_precision_primary": 0.0,
+        "rare_recall_primary": 0.0,
+        "rare_enrichment_primary": null,
+        "n_predicted_rare_clusters_primary": 0,
+        "n_predicted_rare_spots_primary": 0,
+        "rare_tp_primary": 0
+      },
+      "lab_lynn": {
+        "n_clusters": 5,
+        "ari": 0.33728720812918755,
+        "nmi": 0.40449348703728555,
+        "boundary_f1": 0.5538770053475935,
+        "rare_f1_primary": 0.0,
+        "rare_f1_secondary": 0.0,
+        "rare_precision_primary": 0.0,
+        "rare_recall_primary": 0.0,
+        "rare_enrichment_primary": null,
+        "n_predicted_rare_clusters_primary": 0,
+        "n_predicted_rare_spots_primary": 0,
+        "rare_tp_primary": 0
+      },
+      "delta_lab_lynn_minus_final_annot": {
+        "ari": 0.007465971073068456,
+        "nmi": 0.002242390707194064,
+        "boundary_f1": 0.001224590462399533,
+        "rare_f1_primary": 0.0,
+        "rare_f1_secondary": 0.0
+      }
+    },
+    {
+      "group": "1_default_100ep_AB",
+      "arm": "default_B_k10",
+      "seed": 0,
+      "run_id": "stage1_B_k10_seed0",
+      "pred_path": "experiments/runs/stage1_B_k10_seed0/pred.npy",
+      "final_annot": {
+        "n_clusters": 5,
+        "ari": 0.33037032090154905,
+        "nmi": 0.40202815544037135,
+        "boundary_f1": 0.5536574104610514,
+        "rare_f1_primary": 0.0,
+        "rare_f1_secondary": 0.0,
+        "rare_precision_primary": 0.0,
+        "rare_recall_primary": 0.0,
+        "rare_enrichment_primary": null,
+        "n_predicted_rare_clusters_primary": 0,
+        "n_predicted_rare_spots_primary": 0,
+        "rare_tp_primary": 0
+      },
+      "lab_lynn": {
+        "n_clusters": 5,
+        "ari": 0.33781928326312816,
+        "nmi": 0.4042554496894796,
+        "boundary_f1": 0.5547611092549282,
+        "rare_f1_primary": 0.0,
+        "rare_f1_secondary": 0.0,
+        "rare_precision_primary": 0.0,
+        "rare_recall_primary": 0.0,
+        "rare_enrichment_primary": null,
+        "n_predicted_rare_clusters_primary": 0,
+        "n_predicted_rare_spots_primary": 0,
+        "rare_tp_primary": 0
+      },
+      "delta_lab_lynn_minus_final_annot": {
+        "ari": 0.007448962361579103,
+        "nmi": 0.002227294249108225,
+        "boundary_f1": 0.0011036987938767284,
+        "rare_f1_primary": 0.0,
+        "rare_f1_secondary": 0.0
+      }
+    },
+    {
+      "group": "1_default_100ep_AB",
+      "arm": "default_B_k10",
+      "seed": 1,
+      "run_id": "stage1_B_k10_seed1",
+      "pred_path": "experiments/runs/stage1_B_k10_seed1/pred.npy",
+      "final_annot": {
+        "n_clusters": 5,
+        "ari": 0.3292382572245398,
+        "nmi": 0.4014544642105459,
+        "boundary_f1": 0.5521245711269465,
+        "rare_f1_primary": 0.0,
+        "rare_f1_secondary": 0.0,
+        "rare_precision_primary": 0.0,
+        "rare_recall_primary": 0.0,
+        "rare_enrichment_primary": null,
+        "n_predicted_rare_clusters_primary": 0,
+        "n_predicted_rare_spots_primary": 0,
+        "rare_tp_primary": 0
+      },
+      "lab_lynn": {
+        "n_clusters": 5,
+        "ari": 0.3367100857551256,
+        "nmi": 0.4036910965016024,
+        "boundary_f1": 0.5533422459893048,
+        "rare_f1_primary": 0.0,
+        "rare_f1_secondary": 0.0,
+        "rare_precision_primary": 0.0,
+        "rare_recall_primary": 0.0,
+        "rare_enrichment_primary": null,
+        "n_predicted_rare_clusters_primary": 0,
+        "n_predicted_rare_spots_primary": 0,
+        "rare_tp_primary": 0
+      },
+      "delta_lab_lynn_minus_final_annot": {
+        "ari": 0.007471828530585811,
+        "nmi": 0.002236632291056473,
+        "boundary_f1": 0.0012176748623583533,
+        "rare_f1_primary": 0.0,
+        "rare_f1_secondary": 0.0
+      }
+    },
+    {
+      "group": "1_default_100ep_AB",
+      "arm": "default_B_k10",
+      "seed": 42,
+      "run_id": "stage1_B_k10_seed42",
+      "pred_path": "experiments/runs/stage1_B_k10_seed42/pred.npy",
+      "final_annot": {
+        "n_clusters": 5,
+        "ari": 0.3297397251923839,
+        "nmi": 0.4023518406355821,
+        "boundary_f1": 0.5517469123571759,
+        "rare_f1_primary": 0.0,
+        "rare_f1_secondary": 0.0,
+        "rare_precision_primary": 0.0,
+        "rare_recall_primary": 0.0,
+        "rare_enrichment_primary": null,
+        "n_predicted_rare_clusters_primary": 0,
+        "n_predicted_rare_spots_primary": 0,
+        "rare_tp_primary": 0
+      },
+      "lab_lynn": {
+        "n_clusters": 5,
+        "ari": 0.3371900649547573,
+        "nmi": 0.4045934065854013,
+        "boundary_f1": 0.552960856473737,
+        "rare_f1_primary": 0.0,
+        "rare_f1_secondary": 0.0,
+        "rare_precision_primary": 0.0,
+        "rare_recall_primary": 0.0,
+        "rare_enrichment_primary": null,
+        "n_predicted_rare_clusters_primary": 0,
+        "n_predicted_rare_spots_primary": 0,
+        "rare_tp_primary": 0
+      },
+      "delta_lab_lynn_minus_final_annot": {
+        "ari": 0.007450339762373359,
+        "nmi": 0.002241565949819224,
+        "boundary_f1": 0.001213944116561172,
+        "rare_f1_primary": 0.0,
+        "rare_f1_secondary": 0.0
+      }
+    },
+    {
+      "group": "2_aligned_30ep_HGTConv",
+      "arm": "aligned_Astar",
+      "seed": 0,
+      "run_id": "Astar_seed0",
+      "pred_path": "experiments/runs/aligned_comparison/Astar_seed0/pred.npy",
+      "final_annot": {
+        "n_clusters": 5,
+        "ari": 0.20576622591758295,
+        "nmi": 0.2842728274816857,
+        "boundary_f1": 0.6036025429715093,
+        "rare_f1_primary": 0.0,
+        "rare_f1_secondary": 0.0,
+        "rare_precision_primary": 0.0,
+        "rare_recall_primary": 0.0,
+        "rare_enrichment_primary": 0.0,
+        "n_predicted_rare_clusters_primary": 1,
+        "n_predicted_rare_spots_primary": 22,
+        "rare_tp_primary": 0
+      },
+      "lab_lynn": {
+        "n_clusters": 5,
+        "ari": 0.2155074735458594,
+        "nmi": 0.2885216975555035,
+        "boundary_f1": 0.6054073368270605,
+        "rare_f1_primary": 0.0,
+        "rare_f1_secondary": 0.0,
+        "rare_precision_primary": 0.0,
+        "rare_recall_primary": 0.0,
+        "rare_enrichment_primary": 0.0,
+        "n_predicted_rare_clusters_primary": 1,
+        "n_predicted_rare_spots_primary": 22,
+        "rare_tp_primary": 0
+      },
+      "delta_lab_lynn_minus_final_annot": {
+        "ari": 0.00974124762827644,
+        "nmi": 0.004248870073817801,
+        "boundary_f1": 0.0018047938555512122,
+        "rare_f1_primary": 0.0,
+        "rare_f1_secondary": 0.0
+      }
+    },
+    {
+      "group": "2_aligned_30ep_HGTConv",
+      "arm": "aligned_Astar",
+      "seed": 1,
+      "run_id": "Astar_seed1",
+      "pred_path": "experiments/runs/aligned_comparison/Astar_seed1/pred.npy",
+      "final_annot": {
+        "n_clusters": 5,
+        "ari": 0.19762258311068098,
+        "nmi": 0.27170028685905606,
+        "boundary_f1": 0.5993694604723098,
+        "rare_f1_primary": 0.0,
+        "rare_f1_secondary": 0.0,
+        "rare_precision_primary": 0.0,
+        "rare_recall_primary": 0.0,
+        "rare_enrichment_primary": 0.0,
+        "n_predicted_rare_clusters_primary": 1,
+        "n_predicted_rare_spots_primary": 44,
+        "rare_tp_primary": 0
+      },
+      "lab_lynn": {
+        "n_clusters": 5,
+        "ari": 0.20881738608420314,
+        "nmi": 0.2764856649088205,
+        "boundary_f1": 0.6045139933794764,
+        "rare_f1_primary": 0.0,
+        "rare_f1_secondary": 0.0,
+        "rare_precision_primary": 0.0,
+        "rare_recall_primary": 0.0,
+        "rare_enrichment_primary": 0.0,
+        "n_predicted_rare_clusters_primary": 1,
+        "n_predicted_rare_spots_primary": 44,
+        "rare_tp_primary": 0
+      },
+      "delta_lab_lynn_minus_final_annot": {
+        "ari": 0.011194802973522155,
+        "nmi": 0.004785378049764422,
+        "boundary_f1": 0.005144532907166655,
+        "rare_f1_primary": 0.0,
+        "rare_f1_secondary": 0.0
+      }
+    },
+    {
+      "group": "2_aligned_30ep_HGTConv",
+      "arm": "aligned_Astar",
+      "seed": 42,
+      "run_id": "Astar_seed42",
+      "pred_path": "experiments/runs/aligned_comparison/Astar_seed42/pred.npy",
+      "final_annot": {
+        "n_clusters": 5,
+        "ari": 0.18770360248521645,
+        "nmi": 0.26931234794045966,
+        "boundary_f1": 0.5829026317352819,
+        "rare_f1_primary": 0.0,
+        "rare_f1_secondary": 0.0,
+        "rare_precision_primary": 0.0,
+        "rare_recall_primary": 0.0,
+        "rare_enrichment_primary": 0.0,
+        "n_predicted_rare_clusters_primary": 1,
+        "n_predicted_rare_spots_primary": 48,
+        "rare_tp_primary": 0
+      },
+      "lab_lynn": {
+        "n_clusters": 5,
+        "ari": 0.1978856643692701,
+        "nmi": 0.27380797888539016,
+        "boundary_f1": 0.586403798761796,
+        "rare_f1_primary": 0.0,
+        "rare_f1_secondary": 0.0,
+        "rare_precision_primary": 0.0,
+        "rare_recall_primary": 0.0,
+        "rare_enrichment_primary": 0.0,
+        "n_predicted_rare_clusters_primary": 1,
+        "n_predicted_rare_spots_primary": 48,
+        "rare_tp_primary": 0
+      },
+      "delta_lab_lynn_minus_final_annot": {
+        "ari": 0.010182061884053656,
+        "nmi": 0.004495630944930495,
+        "boundary_f1": 0.0035011670265141515,
+        "rare_f1_primary": 0.0,
+        "rare_f1_secondary": 0.0
+      }
+    },
+    {
+      "group": "2_aligned_30ep_HGTConv",
+      "arm": "aligned_B0",
+      "seed": 0,
+      "run_id": "B0_seed0",
+      "pred_path": "experiments/runs/aligned_comparison/B0_seed0/pred.npy",
+      "final_annot": {
+        "n_clusters": 5,
+        "ari": 0.06128274755966432,
+        "nmi": 0.1135720377795462,
+        "boundary_f1": 0.5569667538289129,
+        "rare_f1_primary": 0.17302798982188294,
+        "rare_f1_secondary": 0.17302798982188294,
+        "rare_precision_primary": 0.3008849557522124,
+        "rare_recall_primary": 0.12142857142857143,
+        "rare_enrichment_primary": 3.7438685208596714,
+        "n_predicted_rare_clusters_primary": 1,
+        "n_predicted_rare_spots_primary": 113,
+        "rare_tp_primary": 34
+      },
+      "lab_lynn": {
+        "n_clusters": 5,
+        "ari": 0.06263057676565738,
+        "nmi": 0.11488769675955675,
+        "boundary_f1": 0.5514608859566447,
+        "rare_f1_primary": 0.16119402985074627,
+        "rare_f1_secondary": 0.16119402985074627,
+        "rare_precision_primary": 0.23893805309734514,
+        "rare_recall_primary": 0.12162162162162163,
+        "rare_enrichment_primary": 3.749820617077255,
+        "n_predicted_rare_clusters_primary": 1,
+        "n_predicted_rare_spots_primary": 113,
+        "rare_tp_primary": 27
+      },
+      "delta_lab_lynn_minus_final_annot": {
+        "ari": 0.0013478292059930577,
+        "nmi": 0.0013156589800105423,
+        "boundary_f1": -0.005505867872268255,
+        "rare_f1_primary": -0.011833959971136676,
+        "rare_f1_secondary": -0.011833959971136676
+      }
+    },
+    {
+      "group": "2_aligned_30ep_HGTConv",
+      "arm": "aligned_B0",
+      "seed": 1,
+      "run_id": "B0_seed1",
+      "pred_path": "experiments/runs/aligned_comparison/B0_seed1/pred.npy",
+      "final_annot": {
+        "n_clusters": 5,
+        "ari": 0.1470135842102322,
+        "nmi": 0.2218338491431139,
+        "boundary_f1": 0.5756777691711852,
+        "rare_f1_primary": 0.0,
+        "rare_f1_secondary": 0.0,
+        "rare_precision_primary": 0.0,
+        "rare_recall_primary": 0.0,
+        "rare_enrichment_primary": null,
+        "n_predicted_rare_clusters_primary": 0,
+        "n_predicted_rare_spots_primary": 0,
+        "rare_tp_primary": 0
+      },
+      "lab_lynn": {
+        "n_clusters": 5,
+        "ari": 0.1507439499204339,
+        "nmi": 0.22529132115578743,
+        "boundary_f1": 0.5715478115707653,
+        "rare_f1_primary": 0.0,
+        "rare_f1_secondary": 0.0,
+        "rare_precision_primary": 0.0,
+        "rare_recall_primary": 0.0,
+        "rare_enrichment_primary": null,
+        "n_predicted_rare_clusters_primary": 0,
+        "n_predicted_rare_spots_primary": 0,
+        "rare_tp_primary": 0
+      },
+      "delta_lab_lynn_minus_final_annot": {
+        "ari": 0.0037303657102017163,
+        "nmi": 0.003457472012673518,
+        "boundary_f1": -0.004129957600419898,
+        "rare_f1_primary": 0.0,
+        "rare_f1_secondary": 0.0
+      }
+    },
+    {
+      "group": "2_aligned_30ep_HGTConv",
+      "arm": "aligned_B0",
+      "seed": 42,
+      "run_id": "B0_seed42",
+      "pred_path": "experiments/runs/aligned_comparison/B0_seed42/pred.npy",
+      "final_annot": {
+        "n_clusters": 4,
+        "ari": 0.029767027463103838,
+        "nmi": 0.06668775955846712,
+        "boundary_f1": 0.5335234022333096,
+        "rare_f1_primary": 0.004618937644341801,
+        "rare_f1_secondary": 0.004618937644341801,
+        "rare_precision_primary": 0.006535947712418301,
+        "rare_recall_primary": 0.0035714285714285713,
+        "rare_enrichment_primary": 0.08132586367880486,
+        "n_predicted_rare_clusters_primary": 1,
+        "n_predicted_rare_spots_primary": 153,
+        "rare_tp_primary": 1
+      },
+      "lab_lynn": {
+        "n_clusters": 4,
+        "ari": 0.03147693224568543,
+        "nmi": 0.06786777536271374,
+        "boundary_f1": 0.5280828816729819,
+        "rare_f1_primary": 0.005333333333333333,
+        "rare_f1_secondary": 0.005333333333333333,
+        "rare_precision_primary": 0.006535947712418301,
+        "rare_recall_primary": 0.0045045045045045045,
+        "rare_enrichment_primary": 0.10257316139669082,
+        "n_predicted_rare_clusters_primary": 1,
+        "n_predicted_rare_spots_primary": 153,
+        "rare_tp_primary": 1
+      },
+      "delta_lab_lynn_minus_final_annot": {
+        "ari": 0.0017099047825815915,
+        "nmi": 0.0011800158042466202,
+        "boundary_f1": -0.005440520560327733,
+        "rare_f1_primary": 0.0007143956889915318,
+        "rare_f1_secondary": 0.0007143956889915318
+      }
+    },
+    {
+      "group": "3_aligned_prototype_C1_D0",
+      "arm": "C1_default",
+      "seed": 0,
+      "run_id": "stage2_C_t0.2_d0.8_seed0_topz20_klX_gz_C1_default",
+      "pred_path": "archived_external:aligned_C1_D0/stage2_C_t0.2_d0.8_seed0_topz20_klX_gz_C1_default/pred.npy (recount in experiments/reports/aligned_prototype_independent_recount.json)",
+      "final_annot": {
+        "n_clusters": 5,
+        "ari": 0.09757364348467804,
+        "nmi": 0.17586486473337193,
+        "boundary_f1": 0.5298120544394037,
+        "rare_f1_primary": 0.004597701149425287,
+        "rare_f1_secondary": 0.004597701149425287,
+        "rare_precision_primary": 0.0064516129032258064,
+        "rare_recall_primary": 0.0035714285714285713,
+        "rare_enrichment_primary": 0.08027649769585253,
+        "n_predicted_rare_clusters_primary": 2,
+        "n_predicted_rare_spots_primary": 155,
+        "rare_tp_primary": 1
+      },
+      "lab_lynn": {
+        "n_clusters": 5,
+        "ari": 0.10377552710779192,
+        "nmi": 0.1777034004859117,
+        "boundary_f1": 0.52882096069869,
+        "rare_f1_primary": 0.005305039787798408,
+        "rare_f1_secondary": 0.005305039787798408,
+        "rare_precision_primary": 0.0064516129032258064,
+        "rare_recall_primary": 0.0045045045045045045,
+        "rare_enrichment_primary": 0.1012496367335077,
+        "n_predicted_rare_clusters_primary": 2,
+        "n_predicted_rare_spots_primary": 155,
+        "rare_tp_primary": 1
+      },
+      "delta_lab_lynn_minus_final_annot": {
+        "ari": 0.006201883623113885,
+        "nmi": 0.0018385357525397827,
+        "boundary_f1": -0.000991093740713711,
+        "rare_f1_primary": 0.0007073386383731209,
+        "rare_f1_secondary": 0.0007073386383731209
+      }
+    },
+    {
+      "group": "3_aligned_prototype_C1_D0",
+      "arm": "C1_default",
+      "seed": 1,
+      "run_id": "stage2_C_t0.2_d0.8_seed1_topz20_klX_gz_C1_default",
+      "pred_path": "archived_external:aligned_C1_D0/stage2_C_t0.2_d0.8_seed1_topz20_klX_gz_C1_default/pred.npy (recount in experiments/reports/aligned_prototype_independent_recount.json)",
+      "final_annot": {
+        "n_clusters": 4,
+        "ari": 0.07676058115591412,
+        "nmi": 0.12745571647385429,
+        "boundary_f1": 0.32001273682534626,
+        "rare_f1_primary": 0.004784688995215311,
+        "rare_f1_secondary": 0.004784688995215311,
+        "rare_precision_primary": 0.007246376811594203,
+        "rare_recall_primary": 0.0035714285714285713,
+        "rare_enrichment_primary": 0.09016563146997929,
+        "n_predicted_rare_clusters_primary": 2,
+        "n_predicted_rare_spots_primary": 138,
+        "rare_tp_primary": 1
+      },
+      "lab_lynn": {
+        "n_clusters": 4,
+        "ari": 0.08158046525351229,
+        "nmi": 0.1303620980575386,
+        "boundary_f1": 0.3228206372311176,
+        "rare_f1_primary": 0.005555555555555556,
+        "rare_f1_secondary": 0.005555555555555556,
+        "rare_precision_primary": 0.007246376811594203,
+        "rare_recall_primary": 0.0045045045045045045,
+        "rare_enrichment_primary": 0.11372241807024416,
+        "n_predicted_rare_clusters_primary": 2,
+        "n_predicted_rare_spots_primary": 138,
+        "rare_tp_primary": 1
+      },
+      "delta_lab_lynn_minus_final_annot": {
+        "ari": 0.004819884097598162,
+        "nmi": 0.0029063815836843088,
+        "boundary_f1": 0.0028079004057713353,
+        "rare_f1_primary": 0.000770866560340245,
+        "rare_f1_secondary": 0.000770866560340245
+      }
+    },
+    {
+      "group": "3_aligned_prototype_C1_D0",
+      "arm": "C1_default",
+      "seed": 42,
+      "run_id": "stage2_C_t0.2_d0.8_seed42_topz20_klX_gz_C1_default",
+      "pred_path": "archived_external:aligned_C1_D0/stage2_C_t0.2_d0.8_seed42_topz20_klX_gz_C1_default/pred.npy (recount in experiments/reports/aligned_prototype_independent_recount.json)",
+      "final_annot": {
+        "n_clusters": 5,
+        "ari": 0.1373107443926825,
+        "nmi": 0.19633216308788884,
+        "boundary_f1": 0.5551273817169771,
+        "rare_f1_primary": 0.0,
+        "rare_f1_secondary": 0.0,
+        "rare_precision_primary": 0.0,
+        "rare_recall_primary": 0.0,
+        "rare_enrichment_primary": 0.0,
+        "n_predicted_rare_clusters_primary": 1,
+        "n_predicted_rare_spots_primary": 42,
+        "rare_tp_primary": 0
+      },
+      "lab_lynn": {
+        "n_clusters": 5,
+        "ari": 0.14152392124275404,
+        "nmi": 0.1982322457704078,
+        "boundary_f1": 0.5522501081782778,
+        "rare_f1_primary": 0.0,
+        "rare_f1_secondary": 0.0,
+        "rare_precision_primary": 0.0,
+        "rare_recall_primary": 0.0,
+        "rare_enrichment_primary": 0.0,
+        "n_predicted_rare_clusters_primary": 1,
+        "n_predicted_rare_spots_primary": 42,
+        "rare_tp_primary": 0
+      },
+      "delta_lab_lynn_minus_final_annot": {
+        "ari": 0.004213176850071526,
+        "nmi": 0.0019000826825189554,
+        "boundary_f1": -0.0028772735386992654,
+        "rare_f1_primary": 0.0,
+        "rare_f1_secondary": 0.0
+      }
+    },
+    {
+      "group": "3_aligned_prototype_C1_D0",
+      "arm": "C1_center_quantile",
+      "seed": 0,
+      "run_id": "stage2_C_t0.2_dq0.2_seed0_topz20_klX_gz_C1_center_quantile",
+      "pred_path": "archived_external:aligned_C1_D0/stage2_C_t0.2_dq0.2_seed0_topz20_klX_gz_C1_center_quantile/pred.npy (recount in experiments/reports/aligned_prototype_independent_recount.json)",
+      "final_annot": {
+        "n_clusters": 5,
+        "ari": 0.19270962499574673,
+        "nmi": 0.25905038820955023,
+        "boundary_f1": 0.6000907338096858,
+        "rare_f1_primary": 0.037037037037037035,
+        "rare_f1_secondary": 0.037037037037037035,
+        "rare_precision_primary": 0.05263157894736842,
+        "rare_recall_primary": 0.02857142857142857,
+        "rare_enrichment_primary": 0.6548872180451127,
+        "n_predicted_rare_clusters_primary": 1,
+        "n_predicted_rare_spots_primary": 152,
+        "rare_tp_primary": 8
+      },
+      "lab_lynn": {
+        "n_clusters": 5,
+        "ari": 0.20126234408889823,
+        "nmi": 0.26314888121661645,
+        "boundary_f1": 0.6015598119050349,
+        "rare_f1_primary": 0.0374331550802139,
+        "rare_f1_secondary": 0.0374331550802139,
+        "rare_precision_primary": 0.046052631578947366,
+        "rare_recall_primary": 0.03153153153153153,
+        "rare_enrichment_primary": 0.7227358937885253,
+        "n_predicted_rare_clusters_primary": 1,
+        "n_predicted_rare_spots_primary": 152,
+        "rare_tp_primary": 7
+      },
+      "delta_lab_lynn_minus_final_annot": {
+        "ari": 0.0085527190931515,
+        "nmi": 0.004098493007066217,
+        "boundary_f1": 0.00146907809534913,
+        "rare_f1_primary": 0.0003961180431768657,
+        "rare_f1_secondary": 0.0003961180431768657
+      }
+    },
+    {
+      "group": "3_aligned_prototype_C1_D0",
+      "arm": "C1_center_quantile",
+      "seed": 1,
+      "run_id": "stage2_C_t0.2_dq0.2_seed1_topz20_klX_gz_C1_center_quantile",
+      "pred_path": "archived_external:aligned_C1_D0/stage2_C_t0.2_dq0.2_seed1_topz20_klX_gz_C1_center_quantile/pred.npy (recount in experiments/reports/aligned_prototype_independent_recount.json)",
+      "final_annot": {
+        "n_clusters": 4,
+        "ari": 0.20166085403421113,
+        "nmi": 0.26122238619603394,
+        "boundary_f1": 0.61693428926942,
+        "rare_f1_primary": 0.0,
+        "rare_f1_secondary": 0.0,
+        "rare_precision_primary": 0.0,
+        "rare_recall_primary": 0.0,
+        "rare_enrichment_primary": null,
+        "n_predicted_rare_clusters_primary": 0,
+        "n_predicted_rare_spots_primary": 0,
+        "rare_tp_primary": 0
+      },
+      "lab_lynn": {
+        "n_clusters": 4,
+        "ari": 0.2132363905523699,
+        "nmi": 0.26603062165332875,
+        "boundary_f1": 0.6219051615610575,
+        "rare_f1_primary": 0.0,
+        "rare_f1_secondary": 0.0,
+        "rare_precision_primary": 0.0,
+        "rare_recall_primary": 0.0,
+        "rare_enrichment_primary": null,
+        "n_predicted_rare_clusters_primary": 0,
+        "n_predicted_rare_spots_primary": 0,
+        "rare_tp_primary": 0
+      },
+      "delta_lab_lynn_minus_final_annot": {
+        "ari": 0.011575536518158763,
+        "nmi": 0.004808235457294807,
+        "boundary_f1": 0.004970872291637507,
+        "rare_f1_primary": 0.0,
+        "rare_f1_secondary": 0.0
+      }
+    },
+    {
+      "group": "3_aligned_prototype_C1_D0",
+      "arm": "C1_center_quantile",
+      "seed": 42,
+      "run_id": "stage2_C_t0.2_dq0.2_seed42_topz20_klX_gz_C1_center_quantile",
+      "pred_path": "archived_external:aligned_C1_D0/stage2_C_t0.2_dq0.2_seed42_topz20_klX_gz_C1_center_quantile/pred.npy (recount in experiments/reports/aligned_prototype_independent_recount.json)",
+      "final_annot": {
+        "n_clusters": 5,
+        "ari": 0.19560158971493843,
+        "nmi": 0.25954581979338154,
+        "boundary_f1": 0.6066865671641791,
+        "rare_f1_primary": 0.0,
+        "rare_f1_secondary": 0.0,
+        "rare_precision_primary": 0.0,
+        "rare_recall_primary": 0.0,
+        "rare_enrichment_primary": 0.0,
+        "n_predicted_rare_clusters_primary": 1,
+        "n_predicted_rare_spots_primary": 8,
+        "rare_tp_primary": 0
+      },
+      "lab_lynn": {
+        "n_clusters": 5,
+        "ari": 0.20746246192839646,
+        "nmi": 0.26434372482411733,
+        "boundary_f1": 0.6119366920381781,
+        "rare_f1_primary": 0.0,
+        "rare_f1_secondary": 0.0,
+        "rare_precision_primary": 0.0,
+        "rare_recall_primary": 0.0,
+        "rare_enrichment_primary": 0.0,
+        "n_predicted_rare_clusters_primary": 1,
+        "n_predicted_rare_spots_primary": 8,
+        "rare_tp_primary": 0
+      },
+      "delta_lab_lynn_minus_final_annot": {
+        "ari": 0.011860872213458024,
+        "nmi": 0.004797905030735794,
+        "boundary_f1": 0.005250124873999007,
+        "rare_f1_primary": 0.0,
+        "rare_f1_secondary": 0.0
+      }
+    },
+    {
+      "group": "3_aligned_prototype_C1_D0",
+      "arm": "C1_confident_quantile",
+      "seed": 0,
+      "run_id": "stage2_C_t0.2_dq0.2_seed0_topz20_confident-only_klX_gz_C1_confident_quantile",
+      "pred_path": "archived_external:aligned_C1_D0/stage2_C_t0.2_dq0.2_seed0_topz20_confident-only_klX_gz_C1_confident_quantile/pred.npy (recount in experiments/reports/aligned_prototype_independent_recount.json)",
+      "final_annot": {
+        "n_clusters": 5,
+        "ari": 0.15489751488357648,
+        "nmi": 0.20508353856388406,
+        "boundary_f1": 0.5847918637653737,
+        "rare_f1_primary": 0.07835051546391752,
+        "rare_f1_secondary": 0.025157232704402517,
+        "rare_precision_primary": 0.09268292682926829,
+        "rare_recall_primary": 0.06785714285714285,
+        "rare_enrichment_primary": 1.1532404181184668,
+        "n_predicted_rare_clusters_primary": 2,
+        "n_predicted_rare_spots_primary": 205,
+        "rare_tp_primary": 19
+      },
+      "lab_lynn": {
+        "n_clusters": 5,
+        "ari": 0.16217442375362448,
+        "nmi": 0.2084525442065596,
+        "boundary_f1": 0.5866235941612826,
+        "rare_f1_primary": 0.08430913348946135,
+        "rare_f1_secondary": 0.03076923076923077,
+        "rare_precision_primary": 0.08780487804878048,
+        "rare_recall_primary": 0.08108108108108109,
+        "rare_enrichment_primary": 1.3779828609096902,
+        "n_predicted_rare_clusters_primary": 2,
+        "n_predicted_rare_spots_primary": 205,
+        "rare_tp_primary": 18
+      },
+      "delta_lab_lynn_minus_final_annot": {
+        "ari": 0.0072769088700480045,
+        "nmi": 0.003369005642675532,
+        "boundary_f1": 0.0018317303959088926,
+        "rare_f1_primary": 0.00595861802554383,
+        "rare_f1_secondary": 0.005611998064828254
+      }
+    },
+    {
+      "group": "3_aligned_prototype_C1_D0",
+      "arm": "C1_confident_quantile",
+      "seed": 1,
+      "run_id": "stage2_C_t0.2_dq0.2_seed1_topz20_confident-only_klX_gz_C1_confident_quantile",
+      "pred_path": "archived_external:aligned_C1_D0/stage2_C_t0.2_dq0.2_seed1_topz20_confident-only_klX_gz_C1_confident_quantile/pred.npy (recount in experiments/reports/aligned_prototype_independent_recount.json)",
+      "final_annot": {
+        "n_clusters": 4,
+        "ari": 0.17341793715618478,
+        "nmi": 0.2289900120469114,
+        "boundary_f1": 0.6041755954203147,
+        "rare_f1_primary": 0.0,
+        "rare_f1_secondary": 0.0,
+        "rare_precision_primary": 0.0,
+        "rare_recall_primary": 0.0,
+        "rare_enrichment_primary": null,
+        "n_predicted_rare_clusters_primary": 0,
+        "n_predicted_rare_spots_primary": 0,
+        "rare_tp_primary": 0
+      },
+      "lab_lynn": {
+        "n_clusters": 4,
+        "ari": 0.18410605326737384,
+        "nmi": 0.23349631320209027,
+        "boundary_f1": 0.6090351366424986,
+        "rare_f1_primary": 0.0,
+        "rare_f1_secondary": 0.0,
+        "rare_precision_primary": 0.0,
+        "rare_recall_primary": 0.0,
+        "rare_enrichment_primary": null,
+        "n_predicted_rare_clusters_primary": 0,
+        "n_predicted_rare_spots_primary": 0,
+        "rare_tp_primary": 0
+      },
+      "delta_lab_lynn_minus_final_annot": {
+        "ari": 0.010688116111189055,
+        "nmi": 0.00450630115517886,
+        "boundary_f1": 0.004859541222183905,
+        "rare_f1_primary": 0.0,
+        "rare_f1_secondary": 0.0
+      }
+    },
+    {
+      "group": "3_aligned_prototype_C1_D0",
+      "arm": "C1_confident_quantile",
+      "seed": 42,
+      "run_id": "stage2_C_t0.2_dq0.2_seed42_topz20_confident-only_klX_gz_C1_confident_quantile",
+      "pred_path": "archived_external:aligned_C1_D0/stage2_C_t0.2_dq0.2_seed42_topz20_confident-only_klX_gz_C1_confident_quantile/pred.npy (recount in experiments/reports/aligned_prototype_independent_recount.json)",
+      "final_annot": {
+        "n_clusters": 5,
+        "ari": 0.1796523320778362,
+        "nmi": 0.22784611284681,
+        "boundary_f1": 0.6127062046920486,
+        "rare_f1_primary": 0.0316622691292876,
+        "rare_f1_secondary": 0.0316622691292876,
+        "rare_precision_primary": 0.06060606060606061,
+        "rare_recall_primary": 0.02142857142857143,
+        "rare_enrichment_primary": 0.7541125541125541,
+        "n_predicted_rare_clusters_primary": 1,
+        "n_predicted_rare_spots_primary": 99,
+        "rare_tp_primary": 6
+      },
+      "lab_lynn": {
+        "n_clusters": 5,
+        "ari": 0.19167931769287685,
+        "nmi": 0.23220633509243177,
+        "boundary_f1": 0.6175604687409803,
+        "rare_f1_primary": 0.037383177570093455,
+        "rare_f1_secondary": 0.037383177570093455,
+        "rare_precision_primary": 0.06060606060606061,
+        "rare_recall_primary": 0.02702702702702703,
+        "rare_enrichment_primary": 0.9511329511329512,
+        "n_predicted_rare_clusters_primary": 1,
+        "n_predicted_rare_spots_primary": 99,
+        "rare_tp_primary": 6
+      },
+      "delta_lab_lynn_minus_final_annot": {
+        "ari": 0.012026985615040647,
+        "nmi": 0.00436022224562177,
+        "boundary_f1": 0.0048542640489316335,
+        "rare_f1_primary": 0.005720908440805854,
+        "rare_f1_secondary": 0.005720908440805854
+      }
+    },
+    {
+      "group": "3_aligned_prototype_C1_D0",
+      "arm": "D0_center_quantile",
+      "seed": 0,
+      "run_id": "stage3_D_k10_t0.2_dq0.2_seed0_topz20_klX_gz_D0_center_quantile",
+      "pred_path": "archived_external:aligned_C1_D0/stage3_D_k10_t0.2_dq0.2_seed0_topz20_klX_gz_D0_center_quantile/pred.npy (recount in experiments/reports/aligned_prototype_independent_recount.json)",
+      "final_annot": {
+        "n_clusters": 6,
+        "ari": 0.12622019286741523,
+        "nmi": 0.1691696283904002,
+        "boundary_f1": 0.5832053505078029,
+        "rare_f1_primary": 0.0853932584269663,
+        "rare_f1_secondary": 0.0853932584269663,
+        "rare_precision_primary": 0.11515151515151516,
+        "rare_recall_primary": 0.06785714285714285,
+        "rare_enrichment_primary": 1.4328138528138528,
+        "n_predicted_rare_clusters_primary": 2,
+        "n_predicted_rare_spots_primary": 165,
+        "rare_tp_primary": 19
+      },
+      "lab_lynn": {
+        "n_clusters": 6,
+        "ari": 0.1290818803035722,
+        "nmi": 0.1716537568648755,
+        "boundary_f1": 0.5772174696082846,
+        "rare_f1_primary": 0.06718346253229975,
+        "rare_f1_secondary": 0.06718346253229975,
+        "rare_precision_primary": 0.07878787878787878,
+        "rare_recall_primary": 0.05855855855855856,
+        "rare_enrichment_primary": 1.2364728364728363,
+        "n_predicted_rare_clusters_primary": 2,
+        "n_predicted_rare_spots_primary": 165,
+        "rare_tp_primary": 13
+      },
+      "delta_lab_lynn_minus_final_annot": {
+        "ari": 0.0028616874361569733,
+        "nmi": 0.0024841284744752945,
+        "boundary_f1": -0.005987880899518294,
+        "rare_f1_primary": -0.01820979589466655,
+        "rare_f1_secondary": -0.01820979589466655
+      }
+    },
+    {
+      "group": "3_aligned_prototype_C1_D0",
+      "arm": "D0_center_quantile",
+      "seed": 1,
+      "run_id": "stage3_D_k10_t0.2_dq0.2_seed1_topz20_klX_gz_D0_center_quantile",
+      "pred_path": "archived_external:aligned_C1_D0/stage3_D_k10_t0.2_dq0.2_seed1_topz20_klX_gz_D0_center_quantile/pred.npy (recount in experiments/reports/aligned_prototype_independent_recount.json)",
+      "final_annot": {
+        "n_clusters": 5,
+        "ari": 0.1480026265060262,
+        "nmi": 0.2327433022656908,
+        "boundary_f1": 0.5950901803607215,
+        "rare_f1_primary": 0.02654867256637168,
+        "rare_f1_secondary": 0.0,
+        "rare_precision_primary": 0.03488372093023256,
+        "rare_recall_primary": 0.02142857142857143,
+        "rare_enrichment_primary": 0.43405315614617934,
+        "n_predicted_rare_clusters_primary": 1,
+        "n_predicted_rare_spots_primary": 172,
+        "rare_tp_primary": 6
+      },
+      "lab_lynn": {
+        "n_clusters": 5,
+        "ari": 0.15420929213777873,
+        "nmi": 0.23586983323095775,
+        "boundary_f1": 0.5919854280510018,
+        "rare_f1_primary": 0.030456852791878174,
+        "rare_f1_secondary": 0.0,
+        "rare_precision_primary": 0.03488372093023256,
+        "rare_recall_primary": 0.02702702702702703,
+        "rare_enrichment_primary": 0.5474544311753614,
+        "n_predicted_rare_clusters_primary": 1,
+        "n_predicted_rare_spots_primary": 172,
+        "rare_tp_primary": 6
+      },
+      "delta_lab_lynn_minus_final_annot": {
+        "ari": 0.006206665631752539,
+        "nmi": 0.003126530965266966,
+        "boundary_f1": -0.0031047523097196272,
+        "rare_f1_primary": 0.003908180225506493,
+        "rare_f1_secondary": 0.0
+      }
+    },
+    {
+      "group": "3_aligned_prototype_C1_D0",
+      "arm": "D0_center_quantile",
+      "seed": 42,
+      "run_id": "stage3_D_k10_t0.2_dq0.2_seed42_topz20_klX_gz_D0_center_quantile",
+      "pred_path": "archived_external:aligned_C1_D0/stage3_D_k10_t0.2_dq0.2_seed42_topz20_klX_gz_D0_center_quantile/pred.npy (recount in experiments/reports/aligned_prototype_independent_recount.json)",
+      "final_annot": {
+        "n_clusters": 5,
+        "ari": 0.007831471000889592,
+        "nmi": 0.023269729965936067,
+        "boundary_f1": 0.5478617889929418,
+        "rare_f1_primary": 0.0,
+        "rare_f1_secondary": 0.0,
+        "rare_precision_primary": 0.0,
+        "rare_recall_primary": 0.0,
+        "rare_enrichment_primary": 0.0,
+        "n_predicted_rare_clusters_primary": 1,
+        "n_predicted_rare_spots_primary": 8,
+        "rare_tp_primary": 0
+      },
+      "lab_lynn": {
+        "n_clusters": 5,
+        "ari": 0.008521663095288916,
+        "nmi": 0.022684050817467282,
+        "boundary_f1": 0.5404776313951865,
+        "rare_f1_primary": 0.0,
+        "rare_f1_secondary": 0.0,
+        "rare_precision_primary": 0.0,
+        "rare_recall_primary": 0.0,
+        "rare_enrichment_primary": 0.0,
+        "n_predicted_rare_clusters_primary": 1,
+        "n_predicted_rare_spots_primary": 8,
+        "rare_tp_primary": 0
+      },
+      "delta_lab_lynn_minus_final_annot": {
+        "ari": 0.0006901920943993244,
+        "nmi": -0.0005856791484687845,
+        "boundary_f1": -0.0073841575977553475,
+        "rare_f1_primary": 0.0,
+        "rare_f1_secondary": 0.0
+      }
+    },
+    {
+      "group": "4_spatialglue_multimodal_res0.9",
+      "arm": "SpatialGlue_res0.9",
+      "seed": 0,
+      "run_id": "SpatialGlue_seed0_res0.9",
+      "pred_path": "experiments/runs/spatialglue_A1_RNA_ADT/seed0/pred_res_0.9.npy",
+      "final_annot": {
+        "n_clusters": 12,
+        "ari": 0.22286458885958021,
+        "nmi": 0.36471133281829893,
+        "boundary_f1": 0.5749552979177481,
+        "rare_f1_primary": 0.16853932584269662,
+        "rare_f1_secondary": 0.16853932584269662,
+        "rare_precision_primary": 0.1388888888888889,
+        "rare_recall_primary": 0.21428571428571427,
+        "rare_enrichment_primary": 1.728174603174603,
+        "n_predicted_rare_clusters_primary": 4,
+        "n_predicted_rare_spots_primary": 432,
+        "rare_tp_primary": 60
+      },
+      "lab_lynn": {
+        "n_clusters": 12,
+        "ari": 0.21968307241109022,
+        "nmi": 0.3599276422554072,
+        "boundary_f1": 0.5660113178927717,
+        "rare_f1_primary": 0.14984709480122324,
+        "rare_f1_secondary": 0.14984709480122324,
+        "rare_precision_primary": 0.11342592592592593,
+        "rare_recall_primary": 0.22072072072072071,
+        "rare_enrichment_primary": 1.780071738405072,
+        "n_predicted_rare_clusters_primary": 4,
+        "n_predicted_rare_spots_primary": 432,
+        "rare_tp_primary": 49
+      },
+      "delta_lab_lynn_minus_final_annot": {
+        "ari": -0.0031815164484899905,
+        "nmi": -0.00478369056289174,
+        "boundary_f1": -0.008943980024976428,
+        "rare_f1_primary": -0.018692231041473384,
+        "rare_f1_secondary": -0.018692231041473384
+      },
+      "per_rare_domain_capture": {
+        "final_annot": {
+          "follicle": {
+            "support": 96,
+            "hits_in_predicted_rare_clusters": 0,
+            "capture_recall": 0.0
+          },
+          "hilum": {
+            "support": 23,
+            "hits_in_predicted_rare_clusters": 22,
+            "capture_recall": 0.9565217391304348
+          },
+          "medulla vessels": {
+            "support": 80,
+            "hits_in_predicted_rare_clusters": 31,
+            "capture_recall": 0.3875
+          },
+          "subcapsular sinus": {
+            "support": 73,
+            "hits_in_predicted_rare_clusters": 3,
+            "capture_recall": 0.0410958904109589
+          },
+          "trabeculae": {
+            "support": 8,
+            "hits_in_predicted_rare_clusters": 4,
+            "capture_recall": 0.5
+          }
+        },
+        "lab_lynn": {
+          "follicle": {
+            "support": 60,
+            "hits_in_predicted_rare_clusters": 0,
+            "capture_recall": 0.0
+          },
+          "hilum": {
+            "support": 23,
+            "hits_in_predicted_rare_clusters": 22,
+            "capture_recall": 0.9565217391304348
+          },
+          "medulla vessels": {
+            "support": 57,
+            "hits_in_predicted_rare_clusters": 20,
+            "capture_recall": 0.3508771929824561
+          },
+          "subcapsular sinus": {
+            "support": 74,
+            "hits_in_predicted_rare_clusters": 3,
+            "capture_recall": 0.04054054054054054
+          },
+          "trabeculae": {
+            "support": 8,
+            "hits_in_predicted_rare_clusters": 4,
+            "capture_recall": 0.5
+          }
+        }
+      }
+    },
+    {
+      "group": "4_spatialglue_multimodal_res0.9",
+      "arm": "SpatialGlue_res0.9",
+      "seed": 1,
+      "run_id": "SpatialGlue_seed1_res0.9",
+      "pred_path": "experiments/runs/spatialglue_A1_RNA_ADT/seed1/pred_res_0.9.npy",
+      "final_annot": {
+        "n_clusters": 11,
+        "ari": 0.2438986778818243,
+        "nmi": 0.3891420319054833,
+        "boundary_f1": 0.5874992622321903,
+        "rare_f1_primary": 0.18474758324382384,
+        "rare_f1_secondary": 0.21813403416557162,
+        "rare_precision_primary": 0.13210445468509985,
+        "rare_recall_primary": 0.30714285714285716,
+        "rare_enrichment_primary": 1.6437568575817423,
+        "n_predicted_rare_clusters_primary": 5,
+        "n_predicted_rare_spots_primary": 651,
+        "rare_tp_primary": 86
+      },
+      "lab_lynn": {
+        "n_clusters": 11,
+        "ari": 0.2415538465966075,
+        "nmi": 0.3860011164219537,
+        "boundary_f1": 0.5801636113930854,
+        "rare_f1_primary": 0.17869415807560138,
+        "rare_f1_secondary": 0.21337126600284495,
+        "rare_precision_primary": 0.11981566820276497,
+        "rare_recall_primary": 0.35135135135135137,
+        "rare_enrichment_primary": 1.8803503964794288,
+        "n_predicted_rare_clusters_primary": 5,
+        "n_predicted_rare_spots_primary": 651,
+        "rare_tp_primary": 78
+      },
+      "delta_lab_lynn_minus_final_annot": {
+        "ari": -0.0023448312852167863,
+        "nmi": -0.0031409154835295716,
+        "boundary_f1": -0.0073356508391049235,
+        "rare_f1_primary": -0.006053425168222465,
+        "rare_f1_secondary": -0.004762768162726666
+      },
+      "per_rare_domain_capture": {
+        "final_annot": {
+          "follicle": {
+            "support": 96,
+            "hits_in_predicted_rare_clusters": 1,
+            "capture_recall": 0.010416666666666666
+          },
+          "hilum": {
+            "support": 23,
+            "hits_in_predicted_rare_clusters": 22,
+            "capture_recall": 0.9565217391304348
+          },
+          "medulla vessels": {
+            "support": 80,
+            "hits_in_predicted_rare_clusters": 20,
+            "capture_recall": 0.25
+          },
+          "subcapsular sinus": {
+            "support": 73,
+            "hits_in_predicted_rare_clusters": 38,
+            "capture_recall": 0.5205479452054794
+          },
+          "trabeculae": {
+            "support": 8,
+            "hits_in_predicted_rare_clusters": 5,
+            "capture_recall": 0.625
+          }
+        },
+        "lab_lynn": {
+          "follicle": {
+            "support": 60,
+            "hits_in_predicted_rare_clusters": 0,
+            "capture_recall": 0.0
+          },
+          "hilum": {
+            "support": 23,
+            "hits_in_predicted_rare_clusters": 22,
+            "capture_recall": 0.9565217391304348
+          },
+          "medulla vessels": {
+            "support": 57,
+            "hits_in_predicted_rare_clusters": 12,
+            "capture_recall": 0.21052631578947367
+          },
+          "subcapsular sinus": {
+            "support": 74,
+            "hits_in_predicted_rare_clusters": 39,
+            "capture_recall": 0.527027027027027
+          },
+          "trabeculae": {
+            "support": 8,
+            "hits_in_predicted_rare_clusters": 5,
+            "capture_recall": 0.625
+          }
+        }
+      }
+    },
+    {
+      "group": "4_spatialglue_multimodal_res0.9",
+      "arm": "SpatialGlue_res0.9",
+      "seed": 42,
+      "run_id": "SpatialGlue_seed42_res0.9",
+      "pred_path": "experiments/runs/spatialglue_A1_RNA_ADT/seed42/pred_res_0.9.npy",
+      "final_annot": {
+        "n_clusters": 10,
+        "ari": 0.2278439244354832,
+        "nmi": 0.36386396095324713,
+        "boundary_f1": 0.5705854579792257,
+        "rare_f1_primary": 0.022130013831258646,
+        "rare_f1_secondary": 0.02857142857142857,
+        "rare_precision_primary": 0.01805869074492099,
+        "rare_recall_primary": 0.02857142857142857,
+        "rare_enrichment_primary": 0.22470170912608833,
+        "n_predicted_rare_clusters_primary": 3,
+        "n_predicted_rare_spots_primary": 443,
+        "rare_tp_primary": 8
+      },
+      "lab_lynn": {
+        "n_clusters": 10,
+        "ari": 0.22182653077014117,
+        "nmi": 0.3565694702086111,
+        "boundary_f1": 0.5593503701934559,
+        "rare_f1_primary": 0.02406015037593985,
+        "rare_f1_secondary": 0.03187250996015936,
+        "rare_precision_primary": 0.01805869074492099,
+        "rare_recall_primary": 0.036036036036036036,
+        "rare_enrichment_primary": 0.28340756105993126,
+        "n_predicted_rare_clusters_primary": 3,
+        "n_predicted_rare_spots_primary": 443,
+        "rare_tp_primary": 8
+      },
+      "delta_lab_lynn_minus_final_annot": {
+        "ari": -0.006017393665342041,
+        "nmi": -0.007294490744636062,
+        "boundary_f1": -0.01123508778576976,
+        "rare_f1_primary": 0.0019301365446812054,
+        "rare_f1_secondary": 0.0033010813887307915
+      },
+      "per_rare_domain_capture": {
+        "final_annot": {
+          "follicle": {
+            "support": 96,
+            "hits_in_predicted_rare_clusters": 0,
+            "capture_recall": 0.0
+          },
+          "hilum": {
+            "support": 23,
+            "hits_in_predicted_rare_clusters": 3,
+            "capture_recall": 0.13043478260869565
+          },
+          "medulla vessels": {
+            "support": 80,
+            "hits_in_predicted_rare_clusters": 5,
+            "capture_recall": 0.0625
+          },
+          "subcapsular sinus": {
+            "support": 73,
+            "hits_in_predicted_rare_clusters": 0,
+            "capture_recall": 0.0
+          },
+          "trabeculae": {
+            "support": 8,
+            "hits_in_predicted_rare_clusters": 0,
+            "capture_recall": 0.0
+          }
+        },
+        "lab_lynn": {
+          "follicle": {
+            "support": 60,
+            "hits_in_predicted_rare_clusters": 0,
+            "capture_recall": 0.0
+          },
+          "hilum": {
+            "support": 23,
+            "hits_in_predicted_rare_clusters": 3,
+            "capture_recall": 0.13043478260869565
+          },
+          "medulla vessels": {
+            "support": 57,
+            "hits_in_predicted_rare_clusters": 5,
+            "capture_recall": 0.08771929824561403
+          },
+          "subcapsular sinus": {
+            "support": 74,
+            "hits_in_predicted_rare_clusters": 0,
+            "capture_recall": 0.0
+          },
+          "trabeculae": {
+            "support": 8,
+            "hits_in_predicted_rare_clusters": 0,
+            "capture_recall": 0.0
+          }
+        }
+      }
+    }
+  ]
+}

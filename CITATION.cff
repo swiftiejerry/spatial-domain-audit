@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "spatial-domain-audit: construct-validity audit and evaluation toolkit for rare-domain spatial transcriptomics clustering"
+abstract: "Construct-validity audit and experimental evaluation toolkit for rare-domain clustering in heterogeneous-graph spatial transcriptomics models, bundling CPU-verifiable predictions, metrics, attainability enumerations, and spatial batching controls."
+version: 1.0.0
+date-released: "2026-12-02"
+license: MIT
+repository-code: "https://github.com/swiftiejerry/spatial-domain-audit"
+keywords:
+  - spatial transcriptomics
+  - rare-domain clustering
+  - construct validity
+  - heterogeneous graph transformer
+  - evaluation audit
+authors:
+  - family-names: Zuo
+    given-names: Dian-Dian
+    affiliation: Faculty of Engineering, Shenzhen MSU-BIT University
+    email: 1120230636@smbu.edu.cn
+    orcid: "https://orcid.org/0009-0008-7240-5791"

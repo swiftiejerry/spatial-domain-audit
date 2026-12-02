@@ -1,0 +1,33 @@
+{
+  "title": "spatial-domain-audit: construct-validity audit and evaluation toolkit for rare-domain spatial transcriptomics clustering",
+  "description": "<p>Construct-validity audit and experimental evaluation toolkit for rare-domain clustering in heterogeneous-graph spatial transcriptomics models. Packages the modular Python audit library (spatial_domain_audit), paired fixed-target and prototype-refresh HGT implementations over the frozen scFormer baseline, protocol configurations, and CPU-verifiable results across Human Lymph Node Visium sections A1 and D1.</p>",
+  "upload_type": "software",
+  "publication_date": "2026-12-02",
+  "creators": [
+    {
+      "name": "Zuo, Dian-Dian",
+      "affiliation": "Faculty of Engineering, Shenzhen MSU-BIT University",
+      "orcid": "0009-0008-7240-5791"
+    }
+  ],
+  "license": "MIT",
+  "access_right": "open",
+  "version": "1.0.0",
+  "keywords": [
+    "spatial transcriptomics",
+    "rare-domain clustering",
+    "construct validity",
+    "heterogeneous graph transformer",
+    "evaluation audit",
+    "reproducibility"
+  ],
+  "related_identifiers": [
+    {
+      "relation": "isDerivedFrom",
+      "identifier": "https://github.com/swiftiejerry/spatial-domain-audit",
+      "resource_type": "software"
+    }
+  ],
+  "communities": [],
+  "language": "eng"
+}
