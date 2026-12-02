@@ -1,5 +1,7 @@
 # spatial-domain-audit
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24745584.svg)](https://doi.org/10.5281/zenodo.24745584)
+
 Construct-validity audit and experimental evaluation toolkit for rare-domain
 clustering in heterogeneous-graph spatial transcriptomics models.
 
@@ -238,6 +240,22 @@ python scripts/audit_representation.py
   prototype runs used all assigned spots for centroid updates. Results apply
   only to the evaluated configurations, not spatial graph methods or dynamic
   clustering in general.
+
+## Citation
+
+If you use this codebase, please cite the Zenodo software archive:
+
+```bibtex
+@software{zuo2026spatialdomainaudit,
+  author       = {Zuo, Dian-Dian},
+  title        = {{spatial-domain-audit: construct-validity audit and evaluation toolkit for rare-domain spatial transcriptomics clustering}},
+  year         = {2026},
+  publisher    = {Zenodo},
+  version      = {v1.0.0},
+  doi          = {10.5281/zenodo.24745584},
+  url          = {https://doi.org/10.5281/zenodo.24745584}
+}
+```
 
 ## Attribution & License
 

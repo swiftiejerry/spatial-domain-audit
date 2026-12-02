@@ -5,6 +5,7 @@ title: "spatial-domain-audit: construct-validity audit and evaluation toolkit fo
 abstract: "Construct-validity audit and experimental evaluation toolkit for rare-domain clustering in heterogeneous-graph spatial transcriptomics models, bundling CPU-verifiable predictions, metrics, attainability enumerations, and spatial batching controls."
 version: 1.0.0
 date-released: "2026-12-02"
+doi: "10.5281/zenodo.24745584"
 license: MIT
 repository-code: "https://github.com/swiftiejerry/spatial-domain-audit"
 keywords:
